@@ -1,18 +1,10 @@
 [
   {
     "repository": "babalae/better-genshin-impact",
-    "sha": "5a3ea7c978089b02c658b9d6438a4879fd901c60",
-    "subject": "fix(pathing): \u8C03\u6574\u6316\u77FF\u666E\u653B\u8FDE\u70B9\u65F6\u957F",
-    "url": "https://github.com/babalae/better-genshin-impact/commit/5a3ea7c978089b02c658b9d6438a4879fd901c60",
-    "committedAt": "2026-11-27T12:30:13+00:00",
-    "fetchedAt": "2026-11-27T19:50:25.5277793+00:00"
-  },
-  {
-    "repository": "babalae/better-genshin-impact",
-    "sha": "f2b1c63f0c670b4050bd2064c2bbc0217abf30ed",
-    "subject": "Merge remote-tracking branch \u0027origin/main\u0027",
-    "url": "https://github.com/babalae/better-genshin-impact/commit/f2b1c63f0c670b4050bd2064c2bbc0217abf30ed",
-    "committedAt": "2026-11-27T12:36:04+00:00",
-    "fetchedAt": "2026-11-27T19:50:25.5277793+00:00"
+    "sha": "1d5bba00768954b1c175606316ad0e8b0e74b7b7",
+    "subject": "fix(onnx): \u8FC7\u6EE4\u865A\u62DF\u663E\u793A\u5668\u9A71\u52A8\u6D3E\u751F\u7684\u91CD\u590D DirectML \u8BBE\u5907 (#3998)",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/1d5bba00768954b1c175606316ad0e8b0e74b7b7",
+    "committedAt": "2026-11-28T12:35:57+00:00",
+    "fetchedAt": "2026-11-28T18:43:10.9969142+00:00"
   }
 ]
