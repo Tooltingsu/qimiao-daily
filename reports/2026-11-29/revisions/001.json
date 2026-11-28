@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "42b27ab7293039c8e142404d0fa050e04e746517",
+  "reportHash": "sha256:6efae6cb26cf57c03d770e02dff49aff3cc5de06b0d91ba69ebceef046551313",
+  "generatedAt": "2026-11-28T18:43:24.0972613+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7411\u670829\u65E5\uFF0C\u661F\u671F\u65E5\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-fix(onnx): \u8FC7\u6EE4\u865A\u62DF\u663E\u793A\u5668\u9A71\u52A8\u6D3E\u751F\u7684\u91CD\u590D DirectML \u8BBE\u5907 (#3998) (1d5bba0)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-\u6218\u6597\u7B56\u7565\uFF1A\u4E07\u80FD\u7B56\u7565\u65B0\u589E\u201C\u74E6\u5217\u91CC\u201D\u002B\u201C\u7C73\u63D0\u4E9A\u201D (#3898) (c1862d2)\n-update repo.json [skip ci] (080e091)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "HEALTHY",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:d02956a6822c6e4b7e6ed571a6c38be20812d7911df63c428fea34c0d1fcfd57",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "1 commits in [2026-11-28T18:00:00.0000000\u002B08:00, 2026-11-29T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-11-28T18:43:10.9969142+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "2 commits in [2026-11-28T18:00:00.0000000\u002B08:00, 2026-11-29T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-11-28T18:43:10.9969142+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-11-28T18:43:10.9969142+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-11-28T18:43:10.9969142+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "HEALTHY",
+      "message": "Fetched 30 official candidates.",
+      "checkedAt": "2026-11-28T18:43:10.9969142+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 13 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-11-28T18:43:10.9969142+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
