@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "latestRevision": 1,
+  "lockedRevision": null,
+  "state": "READY",
+  "sourceCommit": "df6a86443dd05f0e9fc1f24cf0c67ff74c2a72d0",
+  "reportHash": "sha256:de5e63c965515baac409718c77ef0394674973448e8c2e06d931539960122173",
+  "generatedAt": "2026-11-30T23:58:18.7175771+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null
+}

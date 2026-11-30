@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-01",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "df6a86443dd05f0e9fc1f24cf0c67ff74c2a72d0",
+  "reportHash": "sha256:de5e63c965515baac409718c77ef0394674973448e8c2e06d931539960122173",
+  "generatedAt": "2026-11-30T23:58:18.7175771+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u67081\u65E5\uFF0C\u661F\u671F\u4E8C\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u539F\u795E \u5468\u671F\u73A9\u6CD5\u300C\u5E7B\u60F3\u771F\u5883\u5267\u8BD7\u300D\u4ECA\u65E504:00\u5237\u65B0\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-js\uFF0C\u80CC\u5305\u6750\u6599\u7EDF\u8BA1 \u4FEE\u590D\u6587\u5B57\u53CA\u66F4\u65B0\u672C\u5730\u67E5\u770B\u7F51\u9875 (#3902) (2c0aa63)\n-\u5C0F\u66F4\u65B0 (#3904) (ee1db44)\n-update repo.json [skip ci] (816b29c)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "DEGRADED",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:a5c9a8ce9ebc639deddc97f63df8398fd096635599f613750efd6f7171347632",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "0 commits in [2026-11-30T18:00:00.0000000\u002B08:00, 2026-12-01T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-11-30T23:58:01.7477913+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "3 commits in [2026-11-30T18:00:00.0000000\u002B08:00, 2026-12-01T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-11-30T23:58:01.7477913+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-11-30T23:58:01.7477913+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-11-30T23:58:01.7477913+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "DEGRADED",
+      "message": "Bilibili API code -799 after browser-header retries; official account feed needs an authorized session or fallback source.",
+      "checkedAt": "2026-11-30T23:58:01.7477913+00:00",
+      "usedCachedData": true
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 15 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-11-30T23:58:01.7477913+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
