@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "45c5374d72e7195455490511c11133b214b9d213",
+    "subject": "fix(installer): \u8986\u76D6\u5B89\u88C5\u65F6\u4FDD\u7559 Plugins \u76EE\u5F55",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/45c5374d72e7195455490511c11133b214b9d213",
+    "committedAt": "2026-12-01T16:49:02+00:00",
+    "fetchedAt": "2026-12-02T08:34:35.0693453+00:00"
+  },
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "01fe1966e15a2c49cc9c024f430b7617d77a9a84",
+    "subject": "fix(map-mask): \u4FEE\u590D\u5927\u5730\u56FE\u906E\u7F69\u8D85\u65F6\u505C\u6B62\u66F4\u65B0",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/01fe1966e15a2c49cc9c024f430b7617d77a9a84",
+    "committedAt": "2026-12-01T17:39:48+00:00",
+    "fetchedAt": "2026-12-02T08:34:35.0693453+00:00"
+  },
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "17994d6545a26be91e2723c0ae66dcb03e57e483",
+    "subject": "fix(teleport): \u5927\u5730\u56FE\u62D6\u52A8\u907F\u5F00\u53F3\u4FA7\u5206\u5C42\u6309\u94AE",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/17994d6545a26be91e2723c0ae66dcb03e57e483",
+    "committedAt": "2026-12-01T17:49:02+00:00",
+    "fetchedAt": "2026-12-02T08:34:35.0693453+00:00"
+  }
+]
