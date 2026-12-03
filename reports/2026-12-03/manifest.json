@@ -1,12 +1,12 @@
 {
   "date": "2026-12-03",
   "latestRevision": 1,
-  "lockedRevision": null,
-  "state": "READY",
+  "lockedRevision": 1,
+  "state": "LOCKED_AUTO",
   "sourceCommit": "39583506a11e1e7a70c40084573eb8e16e3d3a55",
   "reportHash": "sha256:b75abc59ae66d2847c7a917d0ec2e7c071b26e27b7908924059c9a489ca2faec",
   "generatedAt": "2026-12-03T13:11:00.7765457+00:00",
-  "lockedAt": null,
-  "lockReason": null,
+  "lockedAt": "2026-12-03T13:11:28.197716+00:00",
+  "lockReason": "AUTO_DEADLINE",
   "publishedAt": null
 }
