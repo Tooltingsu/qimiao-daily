@@ -1,0 +1,30 @@
+今天是2026年12月5日，星期六
+
+游戏活动预览
+-原神 发布视频【Genshin Impact Version 7.3 Special Program #GenshinImpact #SpecialProgram】
+-原神 发布视频【Version 7.3 "The World She Loves" Trailer | Genshin Impact  #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Version 7.3 Trailer (Extract 1) | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon #NewVersion】
+-原神 发布视频【Version 7.3 Trailer (Extract 2) | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon #NewVersion】
+-原神 发布视频【Version 7.3 Trailer (Extract 3) | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon #NewVersion】
+-原神 发布视频【Version 7.3 Trailer (Extract 4) | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon #NewVersion】
+-原神 发布视频【Version 7.3 "The World She Loves" Events Overview | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Version 7.3 Trailer (Extract 5) | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon #NewVersion】
+-原神 发布视频【Version 7.3 Trailer (Extract 6) | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon #NewVersion】
+-原神 发布视频【Version 7.3 Event Wishes Announcement #TeyvatVSPhanes #TeamCryoArchon #Anastasya #Danica】
+-原神 发布视频【All falls quiet. #GenshinImpact #Anastasya #TeyvatVSPhanes】
+
+——————————————————
+
+BGI更新预告（所有改动随下一版本同步）
+-fix(AutoBoss): 放宽补充原粹树脂弹窗“使用”按钮的 OCR 裁切区域 (#4019) (1a32db1)
+
+BGI仓库更新
+-小小更新 (#3917) (14e2add)
+-重写背包扫描js，并改名为backpackscanner (#3914) (a126c3b)
+-feat: 调整圣遗物评分权重 (#3916) (879ab7c)
+-update repo.json [skip ci] (a916799)
+
+——————————————————
+
+美图分享
+今汐 鸣潮 来源：pixiv
