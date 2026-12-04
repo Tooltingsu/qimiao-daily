@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "1a32db1770d4fa61e61cc6e5ef9957b4c2ad1f30",
+    "subject": "fix(AutoBoss): \u653E\u5BBD\u8865\u5145\u539F\u7CB9\u6811\u8102\u5F39\u7A97\u201C\u4F7F\u7528\u201D\u6309\u94AE\u7684 OCR \u88C1\u5207\u533A\u57DF (#4019)",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/1a32db1770d4fa61e61cc6e5ef9957b4c2ad1f30",
+    "committedAt": "2026-12-04T14:49:35+00:00",
+    "fetchedAt": "2026-12-04T19:38:57.9160517+00:00"
+  }
+]
