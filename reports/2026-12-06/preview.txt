@@ -1,0 +1,21 @@
+今天是2026年12月6日，星期日
+
+游戏活动预览
+-崩坏：星穹铁道 周期玩法「虚构叙事」明日04:00刷新
+-原神 发布视频【Look. This world is still a beautiful place. #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Wrath and blood... mine to bear. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
+
+——————————————————
+
+BGI更新预告（所有改动随下一版本同步）
+-BetterGI.Assets.Other 1.0.32 (ec8b19c)
+-自动秘境通知附带奖励明细和汇总 (#3757) (84caa8c)
+-fix(启动): 启动游戏前临时关闭 Windows 自动 HDR (#3147) (#4032) (de777c4)
+
+BGI仓库更新
+-update repo.json [skip ci] (993b806)
+
+——————————————————
+
+美图分享
+今汐 鸣潮 来源：pixiv

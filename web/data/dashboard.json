@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "state": "READY",
   "publishTime": "20:00",
   "revision": 1,
-  "generatedAt": "2026-12-04T19:39:12.2411039+00:00",
+  "generatedAt": "2026-12-05T19:09:42.1532292+00:00",
   "publishedAt": null,
-  "health": "DEGRADED",
+  "health": "HEALTHY",
   "manualCounts": {
     "\u6D3B\u52A8": 33,
     "\u5361\u6C60": 14,
@@ -14,55 +14,55 @@
   },
   "automaticCounts": {
     "\u5468\u671F\u73A9\u6CD5": 18,
-    "\u5B98\u65B9\u89C6\u9891": 275,
-    "BGI \u672C\u4F53": 1,
-    "BGI Scripts": 4,
-    "\u7F8E\u56FE\u5019\u9009": 1286
+    "\u5B98\u65B9\u89C6\u9891": 277,
+    "BGI \u672C\u4F53": 3,
+    "BGI Scripts": 1,
+    "\u7F8E\u56FE\u5019\u9009": 1306
   },
-  "artworkPending": 1285,
+  "artworkPending": 1305,
   "conflictCount": 0,
   "repositoryUrl": "https://github.com/Tooltingsu/qimiao-daily",
   "providers": [
     {
       "provider": "GitHub:babalae/better-genshin-impact",
       "status": "HEALTHY",
-      "message": "1 commits in [2026-12-04T18:00:00.0000000\u002B08:00, 2026-12-05T18:00:00.0000000\u002B08:00); provisional before cutoff",
-      "checkedAt": "2026-12-04T19:38:57.9160517+00:00",
+      "message": "3 commits in [2026-12-05T18:00:00.0000000\u002B08:00, 2026-12-06T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
       "usedCachedData": false
     },
     {
       "provider": "GitHub:babalae/bettergi-scripts-list",
       "status": "HEALTHY",
-      "message": "4 commits in [2026-12-04T18:00:00.0000000\u002B08:00, 2026-12-05T18:00:00.0000000\u002B08:00); provisional before cutoff",
-      "checkedAt": "2026-12-04T19:38:57.9160517+00:00",
+      "message": "1 commits in [2026-12-05T18:00:00.0000000\u002B08:00, 2026-12-06T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
       "usedCachedData": false
     },
     {
       "provider": "Video:GENSHIN",
       "status": "HEALTHY",
       "message": "Fetched 15 official candidates.",
-      "checkedAt": "2026-12-04T19:38:57.9160517+00:00",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
       "usedCachedData": false
     },
     {
       "provider": "Video:STARRAIL",
       "status": "HEALTHY",
       "message": "Fetched 15 official candidates.",
-      "checkedAt": "2026-12-04T19:38:57.9160517+00:00",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
       "usedCachedData": false
     },
     {
       "provider": "Video:NTE",
-      "status": "DEGRADED",
-      "message": "Bilibili returned 412 after browser-header retries; official account feed needs an authorized session or fallback source.",
-      "checkedAt": "2026-12-04T19:38:57.9160517+00:00",
-      "usedCachedData": true
+      "status": "HEALTHY",
+      "message": "Fetched 30 official candidates.",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
+      "usedCachedData": false
     },
     {
       "provider": "Pixiv",
       "status": "HEALTHY",
-      "message": "Added 23 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
-      "checkedAt": "2026-12-04T19:38:57.9160517+00:00",
+      "message": "Added 20 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
       "usedCachedData": false
     }
   ],

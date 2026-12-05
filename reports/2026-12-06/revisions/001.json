@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-06",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "96e2a3ab12a8fa56619fb88a54a1a50730e034be",
+  "reportHash": "sha256:c47f46b04d6c7a64510cf6ed7fc8979a5d4b707278f84ae618bc02bd3cfb91bc",
+  "generatedAt": "2026-12-05T19:09:42.1532292+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u67086\u65E5\uFF0C\u661F\u671F\u65E5\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u5D29\u574F\uFF1A\u661F\u7A79\u94C1\u9053 \u5468\u671F\u73A9\u6CD5\u300C\u865A\u6784\u53D9\u4E8B\u300D\u660E\u65E504:00\u5237\u65B0\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Look. This world is still a beautiful place. #Anastasya #TeyvatVSPhanes #TeamCryoArchon\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Wrath and blood... mine to bear. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-BetterGI.Assets.Other 1.0.32 (ec8b19c)\n-\u81EA\u52A8\u79D8\u5883\u901A\u77E5\u9644\u5E26\u5956\u52B1\u660E\u7EC6\u548C\u6C47\u603B (#3757) (84caa8c)\n-fix(\u542F\u52A8): \u542F\u52A8\u6E38\u620F\u524D\u4E34\u65F6\u5173\u95ED Windows \u81EA\u52A8 HDR (#3147) (#4032) (de777c4)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-update repo.json [skip ci] (993b806)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "HEALTHY",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:2588b2fe596898a7e55d42f52665aa5eca2dffc75594d283418a3bf827d3da32",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "3 commits in [2026-12-05T18:00:00.0000000\u002B08:00, 2026-12-06T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "1 commits in [2026-12-05T18:00:00.0000000\u002B08:00, 2026-12-06T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "HEALTHY",
+      "message": "Fetched 30 official candidates.",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 20 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-05T19:09:26.7335016+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
