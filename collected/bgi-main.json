@@ -1,10 +1,26 @@
 [
   {
     "repository": "babalae/better-genshin-impact",
-    "sha": "1a32db1770d4fa61e61cc6e5ef9957b4c2ad1f30",
-    "subject": "fix(AutoBoss): \u653E\u5BBD\u8865\u5145\u539F\u7CB9\u6811\u8102\u5F39\u7A97\u201C\u4F7F\u7528\u201D\u6309\u94AE\u7684 OCR \u88C1\u5207\u533A\u57DF (#4019)",
-    "url": "https://github.com/babalae/better-genshin-impact/commit/1a32db1770d4fa61e61cc6e5ef9957b4c2ad1f30",
-    "committedAt": "2026-12-04T14:49:35+00:00",
-    "fetchedAt": "2026-12-04T19:38:57.9160517+00:00"
+    "sha": "ec8b19c7d30981cd79a5a9eebf54715cbe0ab834",
+    "subject": "BetterGI.Assets.Other 1.0.32",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/ec8b19c7d30981cd79a5a9eebf54715cbe0ab834",
+    "committedAt": "2026-12-05T11:20:53+00:00",
+    "fetchedAt": "2026-12-05T19:09:26.7335016+00:00"
+  },
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "84caa8c3d6c8e97eff8e7bd20faba12fb44753aa",
+    "subject": "\u81EA\u52A8\u79D8\u5883\u901A\u77E5\u9644\u5E26\u5956\u52B1\u660E\u7EC6\u548C\u6C47\u603B (#3757)",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/84caa8c3d6c8e97eff8e7bd20faba12fb44753aa",
+    "committedAt": "2026-12-05T16:24:28+00:00",
+    "fetchedAt": "2026-12-05T19:09:26.7335016+00:00"
+  },
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "de777c41b64fc6fe4e2739028b52f6681a152e66",
+    "subject": "fix(\u542F\u52A8): \u542F\u52A8\u6E38\u620F\u524D\u4E34\u65F6\u5173\u95ED Windows \u81EA\u52A8 HDR (#3147) (#4032)",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/de777c41b64fc6fe4e2739028b52f6681a152e66",
+    "committedAt": "2026-12-05T17:08:28+00:00",
+    "fetchedAt": "2026-12-05T19:09:26.7335016+00:00"
   }
 ]
