@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-07",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "77b50368ad5cdec3319d9a11b593cdb0534d70cc",
+  "reportHash": "sha256:2e7d05fa517b3c7f13505aa7045b49ea68a502991d5e692b99b6e96187ce53e8",
+  "generatedAt": "2026-12-06T19:07:09.9537407+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u67087\u65E5\uFF0C\u661F\u671F\u4E00\n\n\u4ECA\u5929\u662F\u4E8C\u5341\u56DB\u8282\u6C14 \u5927\u96EA\n\u4ECA\u5929\u662F\u3010\u5D29\u574F3 \u742A\u4E9A\u5A1C\u30FB\u5361\u65AF\u5170\u5A1C\u3011\u7684\u751F\u65E5\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u5D29\u574F\uFF1A\u661F\u7A79\u94C1\u9053 \u5468\u671F\u73A9\u6CD5\u300C\u865A\u6784\u53D9\u4E8B\u300D\u4ECA\u65E504:00\u5237\u65B0\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Dawn, kneel before me! #GenshinImpact #Anastasya #TeyvatVSPhanes\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-feat(\u542F\u52A8): \u6DFB\u52A0\u539F\u795E\u542F\u52A8\u53C2\u6570\u8BBE\u7F6E\u7A97\u53E3 (66f1829)\n-chore(ONNX): \u5C06 OCR CPU \u7EBF\u7A0B\u7B56\u7565\u65E5\u5FD7\u964D\u4E3A Debug (3846ded)\n-fix(\u5B50\u4F1A\u8BDD): \u4EC5\u5728\u8FDE\u63A5\u5931\u8D25\u901A\u77E5\u4E2D\u663E\u793A\u8BCA\u65AD\u5165\u53E3 (b13b511)\n-feat(\u684C\u9762\u5206\u8EAB): \u652F\u6301\u4FDD\u5B58\u767B\u5F55\u51ED\u636E\u5E76\u81EA\u52A8\u767B\u5F55 (33c3772)\n-fix(\u81EA\u52A8\u6218\u6597): \u4FEE\u6B63\u827E\u6885\u8389\u57C3\u5143\u7D20\u6218\u6280\u51B7\u5374\u65F6\u95F4 (7aa7f48)\n-fix(\u5FEB\u901F\u4F20\u9001): \u8C03\u6574\u5730\u56FE\u7F29\u653E\u548C\u8BBE\u7F6E\u6309\u94AE\u7684\u8BC6\u522B\u533A\u57DF (b1ade72)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-update repo.json [skip ci] (cc12ae2)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "HEALTHY",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:2cb3125b1dedcd0c94b91d8cf810bc6415c5c4326455a8e14eb24e25b11e20b9",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "6 commits in [2026-12-06T18:00:00.0000000\u002B08:00, 2026-12-07T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-06T19:06:54.629156+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "1 commits in [2026-12-06T18:00:00.0000000\u002B08:00, 2026-12-07T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-06T19:06:54.629156+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-06T19:06:54.629156+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-06T19:06:54.629156+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "HEALTHY",
+      "message": "Fetched 30 official candidates.",
+      "checkedAt": "2026-12-06T19:06:54.629156+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 19 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-06T19:06:54.629156+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
