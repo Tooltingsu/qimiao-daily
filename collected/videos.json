@@ -47,7 +47,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=-mhF3UKV0UU",
     "publishedAt": "2026-12-04T20:54:33+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=0lcI9ZXq6ps",
@@ -88,6 +88,16 @@
     "publishedAt": "2026-09-20T18:00:37+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-09-23T15:22:06.6577464+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=2qM-z6pZVIU",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Based on personal experience, I\u0027d be extremely wary of any meals Vesna has come into contact with.",
+    "sourceUrl": "https://www.youtube.com/watch?v=2qM-z6pZVIU",
+    "publishedAt": "2026-12-07T18:00:17+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=2uJw3z-cYlc",
@@ -357,7 +367,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=AmnM4nuNj0M",
     "publishedAt": "2026-12-06T18:00:27+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ao41yTQ3ijI",
@@ -407,7 +417,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY",
     "publishedAt": "2026-12-04T21:00:15+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=bIVTsn01NNQ",
@@ -437,7 +447,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=c9zVy-KK4o0",
     "publishedAt": "2026-12-04T22:00:11+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=CQmxJqv4QnM",
@@ -647,7 +657,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=FzdB38oDVQQ",
     "publishedAt": "2026-12-05T18:00:07+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=GZE8Hc9iDjI",
@@ -867,7 +877,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=MNsGwiT_lKc",
     "publishedAt": "2026-12-04T20:52:26+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=mS74ntYncz0",
@@ -977,7 +987,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=OCC5F4cqTdc",
     "publishedAt": "2026-12-04T20:55:13+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=OOd6_6nSM48",
@@ -997,7 +1007,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=oPsT3sXOxOg",
     "publishedAt": "2026-12-04T20:55:14+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=oRbDyFrVxaI",
@@ -1037,7 +1047,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=PcAwOrq7Wuc",
     "publishedAt": "2026-12-05T20:00:32+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=pQlyhsaJ3p8",
@@ -1067,7 +1077,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=q4u2fRgZo48",
     "publishedAt": "2026-12-04T20:53:30+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=qS4cAVd_hVg",
@@ -1227,7 +1237,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=URicUVOo4l4",
     "publishedAt": "2026-12-04T20:56:36+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Uxk2SMt-fIY",
@@ -1247,7 +1257,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=UZexGgfhZLs",
     "publishedAt": "2026-12-04T20:51:18+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=v-8PXQzDsRg",
@@ -1257,7 +1267,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=v-8PXQzDsRg",
     "publishedAt": "2026-12-04T20:50:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=vbaOAi_2umw",
@@ -1477,7 +1487,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
     "publishedAt": "2026-12-04T20:00:09+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=zjsfRTDXERA",
@@ -2080,6 +2090,16 @@
     "fetchedAt": "2026-11-07T16:46:25.8145569+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=6turusoT2lU",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "Honkai: Star Rail Version 4.8 \u0022Traveler from the Film Reel\u0022 Special Program",
+    "sourceUrl": "https://www.youtube.com/watch?v=6turusoT2lU",
+    "publishedAt": "2026-12-07T18:01:51+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=8aoq4Y2uQDE",
     "game": "STARRAIL",
     "type": "VIDEO",
@@ -2087,7 +2107,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=8aoq4Y2uQDE",
     "publishedAt": "2026-11-10T10:00:19+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=9IrX1lc27k8",
@@ -2107,7 +2127,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=9zcwsJkUaz8",
     "publishedAt": "2026-11-11T11:00:39+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=aaYSx9xe2wo",
@@ -2127,7 +2147,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=aO9ScbBlito",
     "publishedAt": "2026-11-15T12:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Asggb78zcYA",
@@ -2197,7 +2217,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=C8DuPjxUaAk",
     "publishedAt": "2026-11-12T12:00:03+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=CJnziBXL6hw",
@@ -2257,7 +2277,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=EaQqWl_B8cA",
     "publishedAt": "2026-11-08T12:30:16+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ELm5wbyWeUw",
@@ -2287,7 +2307,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=f52dGzydnFc",
     "publishedAt": "2026-11-13T15:00:32+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=F5FrLb4pjY4",
@@ -2377,7 +2397,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=gqo0QqR8Cpw",
     "publishedAt": "2026-11-12T10:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=gXAqh3C8EXs",
@@ -2417,7 +2437,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=i2NcADoqM5U",
     "publishedAt": "2026-11-11T12:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=idPGtq4imUE",
@@ -2467,7 +2487,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=kqZnxDT_95k",
     "publishedAt": "2026-11-11T18:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=LfvQueP0OrU",
@@ -2507,7 +2527,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=lXQv4ttLetg",
     "publishedAt": "2026-11-08T12:15:31+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=LxsRESfLAZ0",
@@ -2527,7 +2547,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=mFcuRubbJWM",
     "publishedAt": "2026-11-10T20:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=mqV0MLdZ1Jw",
@@ -2677,7 +2697,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=rMcFUTECbMQ",
     "publishedAt": "2026-11-08T12:00:11+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=roinkC5lcBI",
@@ -2717,7 +2737,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=UgpJS9DKo84",
     "publishedAt": "2026-11-10T12:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "523412d1-3375-407c-9f70-a18abc9a662d",
@@ -2757,7 +2777,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=YXBQ77UGOV8",
     "publishedAt": "2026-11-09T10:00:28+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-06T19:06:54.629156+00:00"
+    "fetchedAt": "2026-12-08T00:23:06.05633+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=zgad2zJnk-0",
