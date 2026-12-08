@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-09",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "fa58dafa81b37da7aa0fe1be4956c7be354c6e26",
+  "reportHash": "sha256:6ea15ccdd317042842d6aa8f93d5f9a4487cff690bb96006f2af9f0d946becea",
+  "generatedAt": "2026-12-08T22:16:04.9740929+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u67089\u65E5\uFF0C\u661F\u671F\u4E09\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Chess Game #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-Update version to 0.68.0 (9af31bb)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-\u9B54\u6676\u5757 (#3857) (93b7385)\n-\u4E0A\u4F20\u7CBE\u82F1\u602A\u8DEF\u7EBF (#3860) (7352e91)\n-\u4E0A\u4F20\u5730\u65B9\u7279\u4EA7 (#3861) (6f922c9)\n-\u4E0A\u4F20\u517D\u8089\u8DEF\u7EBF (#3906) (e46ac6c)\n-update repo.json [skip ci] (ad07a0e)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "HEALTHY",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:b17b1d8a51b1b0cca2406506c54b89fe6898ac48d47d7f698072dbefaa3e55d7",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "1 commits in [2026-12-08T18:00:00.0000000\u002B08:00, 2026-12-09T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-08T22:15:50.7404015+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "5 commits in [2026-12-08T18:00:00.0000000\u002B08:00, 2026-12-09T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-08T22:15:50.7404015+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-08T22:15:50.7404015+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-08T22:15:50.7404015+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "HEALTHY",
+      "message": "Fetched 30 official candidates.",
+      "checkedAt": "2026-12-08T22:15:50.7404015+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 22 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-08T22:15:50.7404015+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
