@@ -1,10 +1,26 @@
 [
   {
     "repository": "babalae/better-genshin-impact",
-    "sha": "9af31bb723a7043d4923a748b39ae74828269197",
-    "subject": "Update version to 0.68.0",
-    "url": "https://github.com/babalae/better-genshin-impact/commit/9af31bb723a7043d4923a748b39ae74828269197",
-    "committedAt": "2026-12-08T16:04:49+00:00",
-    "fetchedAt": "2026-12-08T22:15:50.7404015+00:00"
+    "sha": "41ee5829732358eb62fc14f2cae008a8bbee0792",
+    "subject": "\u66F4\u65B0release skill",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/41ee5829732358eb62fc14f2cae008a8bbee0792",
+    "committedAt": "2026-12-09T15:16:45+00:00",
+    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+  },
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "dd8293cbb2d37b822b22001c539a458091dd00f8",
+    "subject": "\u9690\u85CF\u90E8\u5206\u521D\u59CB\u5316\u65E5\u5FD7",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/dd8293cbb2d37b822b22001c539a458091dd00f8",
+    "committedAt": "2026-12-09T15:16:58+00:00",
+    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+  },
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "1ec7f389a8f0a2612e6eb95a63dbc33cd8c25f20",
+    "subject": "chore(ONNX): \u79FB\u9664\u5F53\u524D\u5F15\u64CE\u65E5\u5FD7",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/1ec7f389a8f0a2612e6eb95a63dbc33cd8c25f20",
+    "committedAt": "2026-12-09T16:26:14+00:00",
+    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
   }
 ]
