@@ -1,19 +1,24 @@
-今天是2026年12月9日，星期三
+今天是2026年12月10日，星期四
+
+今天是【原神 恰斯卡】的生日
+
+——————————————————
 
 游戏活动预览
--原神 发布视频【Chess Game #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
+-异环 周期玩法「轨外之境」明日04:00刷新
+-原神 发布视频【Softly snow. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
--Update version to 0.68.0 (9af31bb)
+-更新release skill (41ee582)
+-隐藏部分初始化日志 (dd8293c)
+-chore(ONNX): 移除当前引擎日志 (1ec7f38)
 
 BGI仓库更新
--魔晶块 (#3857) (93b7385)
--上传精英怪路线 (#3860) (7352e91)
--上传地方特产 (#3861) (6f922c9)
--上传兽肉路线 (#3906) (e46ac6c)
--update repo.json [skip ci] (ad07a0e)
+-新增冰结镜映体和补充兽怪暴徒点位 (#3842) (494ca26)
+-修正目录 (9947d6a)
+-update repo.json [skip ci] (0cee297)
 
 ——————————————————
 
