@@ -39,19 +39,6 @@
     "notes": ""
   },
   {
-    "ruleId": "NTE_OUTER_REALM",
-    "game": "NTE",
-    "name": "\u8F68\u5916\u4E4B\u5883",
-    "scheduledStart": "2026-11-27",
-    "startsOn": "2026-11-27",
-    "timePrecision": "EXACT",
-    "startTime": "04:00:00",
-    "endsOn": "2026-12-11",
-    "endTime": "04:00:00",
-    "versionNumber": null,
-    "notes": ""
-  },
-  {
     "ruleId": "GENSHIN_IMAGINARIUM_THEATER",
     "game": "GENSHIN",
     "name": "\u5E7B\u60F3\u771F\u5883\u5267\u8BD7",
@@ -151,6 +138,19 @@
     "timePrecision": "EXACT",
     "startTime": "04:00:00",
     "endsOn": "2027-02-15",
+    "endTime": "04:00:00",
+    "versionNumber": null,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTE_OUTER_REALM",
+    "game": "NTE",
+    "name": "\u8F68\u5916\u4E4B\u5883",
+    "scheduledStart": "2027-01-08",
+    "startsOn": "2027-01-08",
+    "timePrecision": "EXACT",
+    "startTime": "04:00:00",
+    "endsOn": "2027-01-22",
     "endTime": "04:00:00",
     "versionNumber": null,
     "notes": ""
