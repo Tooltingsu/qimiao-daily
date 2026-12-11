@@ -30,6 +30,16 @@
     "fetchedAt": "2026-09-21T16:52:56.5584693+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=_95R2PovEds",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Anastasya\u0027s Character Teaser (Extract 4) | Genshin Impact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+    "sourceUrl": "https://www.youtube.com/watch?v=_95R2PovEds",
+    "publishedAt": "2026-12-10T12:04:07+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=-FWcVlLsjBA",
     "game": "GENSHIN",
     "type": "VIDEO",
@@ -90,6 +100,16 @@
     "fetchedAt": "2026-09-23T15:22:06.6577464+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=22CZuxRNFeg",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Anastasya\u0027s Character Teaser (Extract 3) | Genshin Impact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+    "sourceUrl": "https://www.youtube.com/watch?v=22CZuxRNFeg",
+    "publishedAt": "2026-12-10T12:03:13+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=2qM-z6pZVIU",
     "game": "GENSHIN",
     "type": "VIDEO",
@@ -97,7 +117,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=2qM-z6pZVIU",
     "publishedAt": "2026-12-07T18:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=2uJw3z-cYlc",
@@ -127,7 +147,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=3VQ2cYJihYA",
     "publishedAt": "2026-12-09T18:00:35+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=42AAKzXrU-Y",
@@ -178,6 +198,16 @@
     "publishedAt": "2026-10-07T12:00:30+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-10-22T15:49:28.1066938+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=6amhvWGxW74",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Anastasya\u0027s Character Teaser (Extract 2) | Genshin Impact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+    "sourceUrl": "https://www.youtube.com/watch?v=6amhvWGxW74",
+    "publishedAt": "2026-12-10T12:02:02+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=6gFCnMLSw-Y",
@@ -377,7 +407,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=AmnM4nuNj0M",
     "publishedAt": "2026-12-06T18:00:27+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ao41yTQ3ijI",
@@ -470,6 +500,16 @@
     "fetchedAt": "2026-10-22T15:49:28.1066938+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=ctYADnCX6Zw",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Anastasya\u0027s Character Teaser (Extract 1) | Genshin Impact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+    "sourceUrl": "https://www.youtube.com/watch?v=ctYADnCX6Zw",
+    "publishedAt": "2026-12-10T12:01:12+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=D0ec1yN5i3Y",
     "game": "GENSHIN",
     "type": "VIDEO",
@@ -487,7 +527,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=D24hCtXgrI0",
     "publishedAt": "2026-12-09T12:01:08+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=D3W_TosB9_w",
@@ -607,7 +647,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=eN7l6qRBB6U",
     "publishedAt": "2026-12-08T12:10:37+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Et8dXXOqQZA",
@@ -670,6 +710,16 @@
     "fetchedAt": "2026-10-25T14:54:15.0287231+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=fpeZjZp5KpE",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Character Teaser - \u0022Anastasya: A Night of Peaceful Slumber\u0022 | Genshin Impact #Anastasya",
+    "sourceUrl": "https://www.youtube.com/watch?v=fpeZjZp5KpE",
+    "publishedAt": "2026-12-10T12:00:33+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=fSwBYIeAieo",
     "game": "GENSHIN",
     "type": "VIDEO",
@@ -697,7 +747,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=GIdX66jRMM0",
     "publishedAt": "2026-12-09T12:03:01+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=GZE8Hc9iDjI",
@@ -897,7 +947,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=lxEWT5dzMYs",
     "publishedAt": "2026-12-09T12:02:20+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=M6sKYbtC8pM",
@@ -1097,7 +1147,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=PcAwOrq7Wuc",
     "publishedAt": "2026-12-05T20:00:32+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=pQlyhsaJ3p8",
@@ -1187,7 +1237,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=Rlbmlj8yP78",
     "publishedAt": "2026-12-08T18:00:28+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=s5u5aSDvk0A",
@@ -1457,7 +1507,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=XzL_w0Phkfk",
     "publishedAt": "2026-12-09T12:00:22+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=y1SIHvgh4Lo",
@@ -2160,6 +2210,16 @@
     "fetchedAt": "2026-11-03T18:16:55.2671025+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=6o72hUnNNEY",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "The Game Awards Show Video: \u0022Two Starry Skies, One Encounter\u0022 | Honkai: Star Rail",
+    "sourceUrl": "https://www.youtube.com/watch?v=6o72hUnNNEY",
+    "publishedAt": "2026-12-11T11:37:39+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=6PRnFVdk2_Q",
     "game": "STARRAIL",
     "type": "VIDEO",
@@ -2177,7 +2237,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=6turusoT2lU",
     "publishedAt": "2026-12-07T18:01:51+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=8aoq4Y2uQDE",
@@ -2187,7 +2247,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=8aoq4Y2uQDE",
     "publishedAt": "2026-11-10T10:00:19+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=9IrX1lc27k8",
@@ -2207,7 +2267,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=9zcwsJkUaz8",
     "publishedAt": "2026-11-11T11:00:39+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=aaYSx9xe2wo",
@@ -2227,7 +2287,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=aO9ScbBlito",
     "publishedAt": "2026-11-15T12:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Asggb78zcYA",
@@ -2297,7 +2357,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=C8DuPjxUaAk",
     "publishedAt": "2026-11-12T12:00:03+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=CJnziBXL6hw",
@@ -2357,7 +2417,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=EaQqWl_B8cA",
     "publishedAt": "2026-11-08T12:30:16+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ELm5wbyWeUw",
@@ -2387,7 +2447,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=f52dGzydnFc",
     "publishedAt": "2026-11-13T15:00:32+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=F5FrLb4pjY4",
@@ -2477,7 +2537,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=gqo0QqR8Cpw",
     "publishedAt": "2026-11-12T10:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=gXAqh3C8EXs",
@@ -2517,7 +2577,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=i2NcADoqM5U",
     "publishedAt": "2026-11-11T12:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=idPGtq4imUE",
@@ -2567,7 +2627,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=kqZnxDT_95k",
     "publishedAt": "2026-11-11T18:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=LfvQueP0OrU",
@@ -2607,7 +2667,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=lXQv4ttLetg",
     "publishedAt": "2026-11-08T12:15:31+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=LxsRESfLAZ0",
@@ -2627,7 +2687,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=mFcuRubbJWM",
     "publishedAt": "2026-11-10T20:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=mqV0MLdZ1Jw",
@@ -2817,7 +2877,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=UgpJS9DKo84",
     "publishedAt": "2026-11-10T12:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "523412d1-3375-407c-9f70-a18abc9a662d",
@@ -2857,7 +2917,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=YXBQ77UGOV8",
     "publishedAt": "2026-11-09T10:00:28+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=zgad2zJnk-0",
