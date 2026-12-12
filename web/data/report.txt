@@ -1,16 +1,20 @@
-今天是2026年12月11日，星期五
+今天是2026年12月12日，星期六
 
 游戏活动预览
--异环 周期玩法「轨外之境」今日04:00刷新
--崩坏：星穹铁道 发布视频【The Game Awards Show Video: "Two Starry Skies, One Encounter" | Honkai: Star Rail】
+-原神 发布视频【Fate can be divined, and fortune draws near. #GenshinImpact】
+-原神 发布视频【The hour has crept up on us. We should retire for the night soon. #Anastasya #TeyvatVSPhanes】
+-崩坏：星穹铁道 发布视频【Innominate Negative Trailer — "Final Stop: Scene 1" | Honkai: Star Rail】
+-崩坏：星穹铁道 发布视频【Honkai: Star Rail Version 4.8 "Traveler from the Film Reel" Special Program】
+-崩坏：星穹铁道 发布视频【Version 4.8 Trailer: "Traveler from the Film Reel" | Honkai: Star Rail】
+-崩坏：星穹铁道 发布视频【Version 4.8 "Traveler from the Film Reel" Preview】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
+-Revert "fix(pathing): 修复联机时全队死亡时永远无法完成复苏，日志循环误报【复苏完成】 (#3960)" (9bec4e1)
 
 BGI仓库更新
--update repo.json [skip ci] (54793d4)
--update repo.json [skip ci] (666ed4a)
+-update repo.json [skip ci] (ebc93d8)
 
 ——————————————————
 
