@@ -37,7 +37,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=_95R2PovEds",
     "publishedAt": "2026-12-10T12:04:07+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=-FWcVlLsjBA",
@@ -107,7 +107,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=22CZuxRNFeg",
     "publishedAt": "2026-12-10T12:03:13+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=2qM-z6pZVIU",
@@ -117,7 +117,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=2qM-z6pZVIU",
     "publishedAt": "2026-12-07T18:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=2uJw3z-cYlc",
@@ -147,7 +147,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=3VQ2cYJihYA",
     "publishedAt": "2026-12-09T18:00:35+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=42AAKzXrU-Y",
@@ -207,7 +207,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=6amhvWGxW74",
     "publishedAt": "2026-12-10T12:02:02+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=6gFCnMLSw-Y",
@@ -507,7 +507,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=ctYADnCX6Zw",
     "publishedAt": "2026-12-10T12:01:12+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=D0ec1yN5i3Y",
@@ -527,7 +527,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=D24hCtXgrI0",
     "publishedAt": "2026-12-09T12:01:08+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=D3W_TosB9_w",
@@ -647,7 +647,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=eN7l6qRBB6U",
     "publishedAt": "2026-12-08T12:10:37+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Et8dXXOqQZA",
@@ -717,7 +717,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=fpeZjZp5KpE",
     "publishedAt": "2026-12-10T12:00:33+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=fSwBYIeAieo",
@@ -747,7 +747,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=GIdX66jRMM0",
     "publishedAt": "2026-12-09T12:03:01+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=GZE8Hc9iDjI",
@@ -940,6 +940,16 @@
     "fetchedAt": "2026-12-03T13:10:43.9317968+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=lsK3jaKPiKk",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Fate can be divined, and fortune draws near. #GenshinImpact",
+    "sourceUrl": "https://www.youtube.com/watch?v=lsK3jaKPiKk",
+    "publishedAt": "2026-12-11T18:00:13+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=lxEWT5dzMYs",
     "game": "GENSHIN",
     "type": "VIDEO",
@@ -947,7 +957,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=lxEWT5dzMYs",
     "publishedAt": "2026-12-09T12:02:20+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=M6sKYbtC8pM",
@@ -1237,7 +1247,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=Rlbmlj8yP78",
     "publishedAt": "2026-12-08T18:00:28+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=s5u5aSDvk0A",
@@ -1507,7 +1517,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=XzL_w0Phkfk",
     "publishedAt": "2026-12-09T12:00:22+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=y1SIHvgh4Lo",
@@ -1628,6 +1638,16 @@
     "publishedAt": "2026-08-18T18:00:26+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-09-11T14:55:20.9939257+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=Zp5H-UB-_z4",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "The hour has crept up on us. We should retire for the night soon. #Anastasya #TeyvatVSPhanes",
+    "sourceUrl": "https://www.youtube.com/watch?v=Zp5H-UB-_z4",
+    "publishedAt": "2026-12-11T18:00:29+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ZvCvEDRwJc4",
@@ -2217,7 +2237,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=6o72hUnNNEY",
     "publishedAt": "2026-12-11T11:37:39+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=6PRnFVdk2_Q",
@@ -2235,9 +2255,9 @@
     "type": "VIDEO",
     "title": "Honkai: Star Rail Version 4.8 \u0022Traveler from the Film Reel\u0022 Special Program",
     "sourceUrl": "https://www.youtube.com/watch?v=6turusoT2lU",
-    "publishedAt": "2026-12-07T18:01:51+08:00",
+    "publishedAt": "2026-12-11T20:07:53+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=8aoq4Y2uQDE",
@@ -2247,7 +2267,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=8aoq4Y2uQDE",
     "publishedAt": "2026-11-10T10:00:19+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=9IrX1lc27k8",
@@ -2267,7 +2287,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=9zcwsJkUaz8",
     "publishedAt": "2026-11-11T11:00:39+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=aaYSx9xe2wo",
@@ -2287,7 +2307,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=aO9ScbBlito",
     "publishedAt": "2026-11-15T12:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Asggb78zcYA",
@@ -2357,7 +2377,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=C8DuPjxUaAk",
     "publishedAt": "2026-11-12T12:00:03+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=CJnziBXL6hw",
@@ -2447,7 +2467,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=f52dGzydnFc",
     "publishedAt": "2026-11-13T15:00:32+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=F5FrLb4pjY4",
@@ -2520,6 +2540,16 @@
     "fetchedAt": "2026-10-11T16:35:36.6239617+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=ggYdKKfA_WY",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "Version 4.8 \u0022Traveler from the Film Reel\u0022 Preview",
+    "sourceUrl": "https://www.youtube.com/watch?v=ggYdKKfA_WY",
+    "publishedAt": "2026-12-11T21:35:15+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=GpykEcVpzGs",
     "game": "STARRAIL",
     "type": "VIDEO",
@@ -2537,7 +2567,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=gqo0QqR8Cpw",
     "publishedAt": "2026-11-12T10:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=gXAqh3C8EXs",
@@ -2570,6 +2600,16 @@
     "fetchedAt": "2026-08-29T15:45:21.4394661+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=HyZCRRHn7YM",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "Innominate Negative Trailer \u2014 \u0022Final Stop: Scene 1\u0022 | Honkai: Star Rail",
+    "sourceUrl": "https://www.youtube.com/watch?v=HyZCRRHn7YM",
+    "publishedAt": "2026-12-11T20:05:21+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=i2NcADoqM5U",
     "game": "STARRAIL",
     "type": "VIDEO",
@@ -2577,7 +2617,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=i2NcADoqM5U",
     "publishedAt": "2026-11-11T12:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=idPGtq4imUE",
@@ -2627,7 +2667,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=kqZnxDT_95k",
     "publishedAt": "2026-11-11T18:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=LfvQueP0OrU",
@@ -2687,7 +2727,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=mFcuRubbJWM",
     "publishedAt": "2026-11-10T20:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=mqV0MLdZ1Jw",
@@ -2738,6 +2778,16 @@
     "publishedAt": "2026-10-07T12:00:33+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-10-07T17:42:49.4932626+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=OzbfCoIYG-I",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "Version 4.8 Trailer: \u0022Traveler from the Film Reel\u0022 | Honkai: Star Rail",
+    "sourceUrl": "https://www.youtube.com/watch?v=OzbfCoIYG-I",
+    "publishedAt": "2026-12-11T20:10:09+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=p1LQunqUYnE",
@@ -2877,7 +2927,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=UgpJS9DKo84",
     "publishedAt": "2026-11-10T12:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-11T04:15:22.8608782+00:00"
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
   },
   {
     "id": "523412d1-3375-407c-9f70-a18abc9a662d",

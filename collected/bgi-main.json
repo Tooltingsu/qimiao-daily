@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "9bec4e1df2eab637ccb5f9808cc1900c9192d809",
+    "subject": "Revert \u0022fix(pathing): \u4FEE\u590D\u8054\u673A\u65F6\u5168\u961F\u6B7B\u4EA1\u65F6\u6C38\u8FDC\u65E0\u6CD5\u5B8C\u6210\u590D\u82CF\uFF0C\u65E5\u5FD7\u5FAA\u73AF\u8BEF\u62A5\u3010\u590D\u82CF\u5B8C\u6210\u3011 (#3960)\u0022",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/9bec4e1df2eab637ccb5f9808cc1900c9192d809",
+    "committedAt": "2026-12-11T14:49:50+00:00",
+    "fetchedAt": "2026-12-12T03:59:56.4468472+00:00"
+  }
+]
