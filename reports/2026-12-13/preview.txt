@@ -1,0 +1,20 @@
+今天是2026年12月13日，星期日
+
+游戏活动预览
+-原神 发布视频【I shall not flee. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
+
+——————————————————
+
+BGI更新预告（所有改动随下一版本同步）
+-ci: adapt kachina v2 sliced CAS split and package frame reuse (58af600)
+-fix(桌面分身): 退出时仅检查和注销当前 BetterGI 实例创建的分身 (0f112c3)
+
+BGI仓库更新
+-补充冰结镜映体、兽怪路线 (#3934) (7c671f3)
+-fix(config): 补全Boss列表配置并统一格式 (#3943) (5623554)
+-update repo.json [skip ci] (5aaffc3)
+
+——————————————————
+
+美图分享
+今汐 鸣潮 来源：pixiv

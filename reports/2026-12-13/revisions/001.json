@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-13",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "3984647138b1865b03dae06d280a324ad8fe901a",
+  "reportHash": "sha256:a221ddf4dc0ec2a6ca3a12040ee308c822792a94bd285ea6cd1c119117e3ff94",
+  "generatedAt": "2026-12-13T02:38:30.7629512+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u670813\u65E5\uFF0C\u661F\u671F\u65E5\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010I shall not flee. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-ci: adapt kachina v2 sliced CAS split and package frame reuse (58af600)\n-fix(\u684C\u9762\u5206\u8EAB): \u9000\u51FA\u65F6\u4EC5\u68C0\u67E5\u548C\u6CE8\u9500\u5F53\u524D BetterGI \u5B9E\u4F8B\u521B\u5EFA\u7684\u5206\u8EAB (0f112c3)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-\u8865\u5145\u51B0\u7ED3\u955C\u6620\u4F53\u3001\u517D\u602A\u8DEF\u7EBF (#3934) (7c671f3)\n-fix(config): \u8865\u5168Boss\u5217\u8868\u914D\u7F6E\u5E76\u7EDF\u4E00\u683C\u5F0F (#3943) (5623554)\n-update repo.json [skip ci] (5aaffc3)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "DEGRADED",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:5dbb087ee8f67548404563ce7067bd0bc5ed8036cc0a2ec36de50dbe38777e72",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "2 commits in [2026-12-12T18:00:00.0000000\u002B08:00, 2026-12-13T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-13T02:38:15.7897424+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "3 commits in [2026-12-12T18:00:00.0000000\u002B08:00, 2026-12-13T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-13T02:38:15.7897424+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-13T02:38:15.7897424+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-13T02:38:15.7897424+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "DEGRADED",
+      "message": "Bilibili returned 412 after browser-header retries; official account feed needs an authorized session or fallback source.",
+      "checkedAt": "2026-12-13T02:38:15.7897424+00:00",
+      "usedCachedData": true
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 17 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-13T02:38:15.7897424+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
