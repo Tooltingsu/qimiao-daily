@@ -1,18 +1,1 @@
-[
-  {
-    "repository": "babalae/better-genshin-impact",
-    "sha": "58af6009f49354ba97f74a69aaad98e5b1894478",
-    "subject": "ci: adapt kachina v2 sliced CAS split and package frame reuse",
-    "url": "https://github.com/babalae/better-genshin-impact/commit/58af6009f49354ba97f74a69aaad98e5b1894478",
-    "committedAt": "2026-12-12T14:31:10+00:00",
-    "fetchedAt": "2026-12-13T02:38:15.7897424+00:00"
-  },
-  {
-    "repository": "babalae/better-genshin-impact",
-    "sha": "0f112c315009f40b3278a758735e5462355f3a11",
-    "subject": "fix(\u684C\u9762\u5206\u8EAB): \u9000\u51FA\u65F6\u4EC5\u68C0\u67E5\u548C\u6CE8\u9500\u5F53\u524D BetterGI \u5B9E\u4F8B\u521B\u5EFA\u7684\u5206\u8EAB",
-    "url": "https://github.com/babalae/better-genshin-impact/commit/0f112c315009f40b3278a758735e5462355f3a11",
-    "committedAt": "2026-12-12T20:35:57+00:00",
-    "fetchedAt": "2026-12-13T02:38:15.7897424+00:00"
-  }
-]
+[]
