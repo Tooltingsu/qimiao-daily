@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-15",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "466923ae6ec387afd1873c652ec8444a5bd48d05",
+  "reportHash": "sha256:5d4bd45438b642a09a0be9c183d707fbb5c686e6cbeab51437ef6098872eef66",
+  "generatedAt": "2026-12-15T08:23:18.3521866+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u670815\u65E5\uFF0C\u661F\u671F\u4E8C\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u539F\u795E \u5468\u671F\u73A9\u6CD5\u300C\u6DF1\u5883\u87BA\u65CB\u300D\u660E\u65E504:00\u5237\u65B0\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Anastasya\u0027s Character Trailer (Extract 1) | Genshin Impact #Anastasya #TeyvatVSPhanes\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Anastasya\u0027s Character Trailer (Extract 2) | Genshin Impact #Anastasya #TeyvatVSPhanes\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Anastasya\u0027s Character Trailer (Extract 3) | Genshin Impact #Anastasya #TeyvatVSPhanes\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Anastasya\u0027s Character Trailer (Extract 4) | Genshin Impact #Anastasya #TeyvatVSPhanes\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Anastasya\u0027s Character Trailer (Extract 5) | Genshin Impact #Anastasya #TeyvatVSPhanes\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Anastasya\u0027s Character Trailer (Extract 6) | Genshin Impact #Anastasya #TeyvatVSPhanes\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010\u0022I Have Taken My Place on the Board. We Suffer Not in Vain.\u0022 #Anastasya #TeyvatVSPhanes\u3011\n-\u5D29\u574F\uFF1A\u661F\u7A79\u94C1\u9053 \u53D1\u5E03\u89C6\u9891\u3010\u0022They\u0027ll find me, and this... behind me.\u0022\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Character Trailer - \u0022Danica: Whirling Anchorblade\u0022 | Genshin Impact  #Danica #TeyvatVSPhanes\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Danica\u0027s Character Trailer (Extract 1) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Danica\u0027s Character Trailer (Extract 2) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Danica\u0027s Character Trailer (Extract 3) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Danica\u0027s Character Trailer (Extract 4) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-\u5168\u81EA\u52A8\u5468\u4E00\uFF1A\u65B0\u589E\u9886\u53D6\u52B1\u884C\u4FEE\u8FDC\u5956\u52B1\u529F\u80FD (#3936) (65b0e04)\n-update repo.json [skip ci] (8f59cf1)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "DEGRADED",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:17b18642bbba685299b111afa1dae727eae888590b08f79e667b33929d0dd876",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "0 commits in [2026-12-14T18:00:00.0000000\u002B08:00, 2026-12-15T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-15T08:23:03.1372151+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "2 commits in [2026-12-14T18:00:00.0000000\u002B08:00, 2026-12-15T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-15T08:23:03.1372151+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-15T08:23:03.1372151+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-15T08:23:03.1372151+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "DEGRADED",
+      "message": "Bilibili returned 412 after browser-header retries; official account feed needs an authorized session or fallback source.",
+      "checkedAt": "2026-12-15T08:23:03.1372151+00:00",
+      "usedCachedData": true
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 17 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-15T08:23:03.1372151+00:00",
+      "usedCachedData": false
+    }
+  ]
+}

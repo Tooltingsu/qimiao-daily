@@ -1,0 +1,30 @@
+今天是2026年12月15日，星期二
+
+游戏活动预览
+-原神 周期玩法「深境螺旋」明日04:00刷新
+-原神 发布视频【Anastasya's Character Trailer (Extract 1) | Genshin Impact #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【Anastasya's Character Trailer (Extract 2) | Genshin Impact #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【Anastasya's Character Trailer (Extract 3) | Genshin Impact #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【Anastasya's Character Trailer (Extract 4) | Genshin Impact #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【Anastasya's Character Trailer (Extract 5) | Genshin Impact #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【Anastasya's Character Trailer (Extract 6) | Genshin Impact #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【"I Have Taken My Place on the Board. We Suffer Not in Vain." #Anastasya #TeyvatVSPhanes】
+-崩坏：星穹铁道 发布视频【"They'll find me, and this... behind me."】
+-原神 发布视频【Character Trailer - "Danica: Whirling Anchorblade" | Genshin Impact  #Danica #TeyvatVSPhanes】
+-原神 发布视频【Danica's Character Trailer (Extract 1) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Danica's Character Trailer (Extract 2) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Danica's Character Trailer (Extract 3) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Danica's Character Trailer (Extract 4) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
+
+——————————————————
+
+BGI更新预告（所有改动随下一版本同步）
+
+BGI仓库更新
+-全自动周一：新增领取励行修远奖励功能 (#3936) (65b0e04)
+-update repo.json [skip ci] (8f59cf1)
+
+——————————————————
+
+美图分享
+今汐 鸣潮 来源：pixiv
