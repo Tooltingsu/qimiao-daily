@@ -137,7 +137,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=3_I1q4FlUXE",
     "publishedAt": "2026-12-14T20:03:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=3v93vjZQumA",
@@ -177,7 +177,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=4MOnRxyyfms",
     "publishedAt": "2026-12-14T20:00:18+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=4q0vD75aC5k",
@@ -547,7 +547,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=cXCQOU-3n6o",
     "publishedAt": "2026-12-15T11:00:26+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=D0ec1yN5i3Y",
@@ -667,7 +667,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=DW5BqGKFU28",
     "publishedAt": "2026-12-14T20:04:28+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=EkKVLA5Z6oQ",
@@ -737,7 +737,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=Ezh6PCFo9eI",
     "publishedAt": "2026-12-14T20:01:20+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=f1EQjYxPDP4",
@@ -747,7 +747,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=f1EQjYxPDP4",
     "publishedAt": "2026-12-15T12:04:18+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=F5R3XldcGoA",
@@ -787,7 +787,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=FKS98trxNgM",
     "publishedAt": "2026-12-15T12:00:12+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=fpeZjZp5KpE",
@@ -810,6 +810,16 @@
     "fetchedAt": "2026-09-15T15:29:37.2301959+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=FvNt4n7EFgE",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Version 7.3 Now Available | Genshin Impact #Anastasya #TheWorldSheLoves #TeyvatVSPhanes",
+    "sourceUrl": "https://www.youtube.com/watch?v=FvNt4n7EFgE",
+    "publishedAt": "2026-12-16T12:00:20+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=FzdB38oDVQQ",
     "game": "GENSHIN",
     "type": "VIDEO",
@@ -818,6 +828,16 @@
     "publishedAt": "2026-12-05T18:00:07+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-12-10T01:21:19.1837+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=GcX_p6WWWsI",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "With the Frostcrown\u0027s Arrival, the Long Night Draws to a Close. #Anastasya #TeyvatVSPhanes",
+    "sourceUrl": "https://www.youtube.com/watch?v=GcX_p6WWWsI",
+    "publishedAt": "2026-12-16T11:35:31+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=GIdX66jRMM0",
@@ -847,7 +867,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=HD_krxqJ9UA",
     "publishedAt": "2026-12-15T12:03:12+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=hEUIm_ytbRA",
@@ -868,6 +888,16 @@
     "publishedAt": "2026-09-28T18:00:15+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-10-09T17:23:01.5539516+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=i23lwVfUgDU",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "New Archon Quests Act VII and Act VIII Now Available #TheWorldSheLoves #TeyvatVSPhanes",
+    "sourceUrl": "https://www.youtube.com/watch?v=i23lwVfUgDU",
+    "publishedAt": "2026-12-16T12:00:01+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=iaE0CelptSc",
@@ -957,7 +987,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=JzjhEkjTRXE",
     "publishedAt": "2026-12-15T12:02:20+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=KA8Z0SYYJWU",
@@ -1387,7 +1417,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=SAkhLEyEaAI",
     "publishedAt": "2026-12-14T20:05:08+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=sjFzNk_wbEM",
@@ -1647,7 +1677,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=xu6GGNusOqU",
     "publishedAt": "2026-12-15T12:01:34+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=XzL_w0Phkfk",
@@ -1747,7 +1777,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=z71yRyhJL6o",
     "publishedAt": "2026-12-14T20:02:20+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=zeG7bnlOVTg",
@@ -1837,7 +1867,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV12Gnm6wEAt",
     "publishedAt": "2026-10-23T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV12iKU6eEyj",
@@ -1857,7 +1887,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV13DkZzkE2w",
     "publishedAt": "2026-12-09T20:10:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV13DkZzkEDD",
@@ -1867,7 +1897,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV13DkZzkEDD",
     "publishedAt": "2026-12-09T20:05:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV13ZLw6KEhF",
@@ -1917,7 +1947,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV15r1kz5Eod",
     "publishedAt": "2026-12-07T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV18btt6NEJw",
@@ -1927,7 +1957,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV18btt6NEJw",
     "publishedAt": "2026-09-03T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV18dEr6DErw",
@@ -1947,7 +1977,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV18pp46QEv8",
     "publishedAt": "2026-10-13T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV19tej6oE3H",
@@ -1957,7 +1987,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV19tej6oE3H",
     "publishedAt": "2026-09-24T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1adTj6sEU1",
@@ -1977,7 +2007,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1AtxT6tETW",
     "publishedAt": "2026-10-28T20:05:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1AYsq6kE5v",
@@ -1987,7 +2017,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1AYsq6kE5v",
     "publishedAt": "2026-11-26T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1Bo736yE99",
@@ -2017,7 +2047,17 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1eihe6YEf4",
     "publishedAt": "2026-09-23T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
+  },
+  {
+    "id": "https://www.bilibili.com/video/BV1g9kZz6Ejm",
+    "game": "NTE",
+    "type": "VIDEO",
+    "title": "\u300A\u5F02\u73AF\u300B\u59AE\u590F\u89D2\u8272PV\u4E28\u52AA\u529B",
+    "sourceUrl": "https://www.bilibili.com/video/BV1g9kZz6Ejm",
+    "publishedAt": "2026-12-16T11:00:00+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1gdEr6QE1a",
@@ -2047,7 +2087,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1gHp46pER8",
     "publishedAt": "2026-10-15T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1GSkZzVE8q",
@@ -2057,7 +2097,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1GSkZzVE8q",
     "publishedAt": "2026-12-10T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1hJp469Eo4",
@@ -2067,7 +2107,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1hJp469Eo4",
     "publishedAt": "2026-10-14T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1iWej6hEe6",
@@ -2077,7 +2117,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1iWej6hEe6",
     "publishedAt": "2026-09-21T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1jVtt6LEjP",
@@ -2087,7 +2127,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1jVtt6LEjP",
     "publishedAt": "2026-09-02T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1jWej6hEnK",
@@ -2097,7 +2137,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1jWej6hEnK",
     "publishedAt": "2026-09-19T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1jWej6hET5",
@@ -2107,7 +2147,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1jWej6hET5",
     "publishedAt": "2026-09-17T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1jWej6hEVt",
@@ -2117,7 +2157,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1jWej6hEVt",
     "publishedAt": "2026-09-23T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1Lxej6FEhv",
@@ -2127,7 +2167,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1Lxej6FEhv",
     "publishedAt": "2026-09-16T20:10:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1Nbsq6LE4G",
@@ -2137,7 +2177,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1Nbsq6LE4G",
     "publishedAt": "2026-11-22T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1NUMy6oEgd",
@@ -2157,7 +2197,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1NWxT6cEEe",
     "publishedAt": "2026-11-05T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1NWxT6cEWk",
@@ -2167,7 +2207,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1NWxT6cEWk",
     "publishedAt": "2026-11-04T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1PGLA6dEri",
@@ -2187,7 +2227,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1PWxT6cE4E",
     "publishedAt": "2026-11-06T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1RgM16rEe6",
@@ -2227,7 +2267,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1TExT6eEPu",
     "publishedAt": "2026-10-31T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1TExT6eEsF",
@@ -2237,7 +2277,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1TExT6eEsF",
     "publishedAt": "2026-10-29T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1ttp46EE8m",
@@ -2247,7 +2287,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1ttp46EE8m",
     "publishedAt": "2026-10-11T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1UU4C6kEam",
@@ -2258,6 +2298,16 @@
     "publishedAt": "2026-08-30T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+  },
+  {
+    "id": "https://www.bilibili.com/video/BV1VSkZzVEPt",
+    "game": "NTE",
+    "type": "VIDEO",
+    "title": "\u300A\u5F02\u73AF\u300B\u59AE\u590F\u89D2\u8272\u77ED\u7247\u4E28\u670B\u53CB",
+    "sourceUrl": "https://www.bilibili.com/video/BV1VSkZzVEPt",
+    "publishedAt": "2026-12-14T11:00:00+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1VVKH6vEnH",
@@ -2287,7 +2337,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1wYsq6kEeg",
     "publishedAt": "2026-11-25T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1xiKU6eED2",
@@ -2307,7 +2357,7 @@
     "sourceUrl": "https://www.bilibili.com/video/BV1xwaw6aEpJ",
     "publishedAt": "2026-09-28T11:00:00+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-14T02:22:45.572589+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.bilibili.com/video/BV1y1uq6zEud",
@@ -2417,7 +2467,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=6o72hUnNNEY",
     "publishedAt": "2026-12-11T11:37:39+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=6PRnFVdk2_Q",
@@ -2437,7 +2487,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=6turusoT2lU",
     "publishedAt": "2026-12-11T20:07:53+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=8aoq4Y2uQDE",
@@ -2487,7 +2537,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=aO9ScbBlito",
     "publishedAt": "2026-11-15T12:00:17+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Asggb78zcYA",
@@ -2557,7 +2607,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=C8DuPjxUaAk",
     "publishedAt": "2026-11-12T12:00:03+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=CJnziBXL6hw",
@@ -2647,7 +2697,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=f52dGzydnFc",
     "publishedAt": "2026-11-13T15:00:32+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=F5FrLb4pjY4",
@@ -2717,7 +2767,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=FyA2BGFkKiI",
     "publishedAt": "2026-12-12T14:00:15+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=FZhukNdLXkQ",
@@ -2737,7 +2787,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=ggYdKKfA_WY",
     "publishedAt": "2026-12-11T21:35:15+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=GpykEcVpzGs",
@@ -2757,7 +2807,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=gqo0QqR8Cpw",
     "publishedAt": "2026-11-12T10:00:24+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=GVHpwqFiVlc",
@@ -2767,7 +2817,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=GVHpwqFiVlc",
     "publishedAt": "2026-12-12T12:00:22+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=gXAqh3C8EXs",
@@ -2807,7 +2857,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=HyZCRRHn7YM",
     "publishedAt": "2026-12-11T20:05:21+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=i2NcADoqM5U",
@@ -2847,7 +2897,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=iKgwO1GHqdc",
     "publishedAt": "2026-12-12T13:00:29+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ItNs39qvw_w",
@@ -2977,7 +3027,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=o0WDpIO7ZkI",
     "publishedAt": "2026-12-15T12:00:03+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=oMw1Wtcn20Q",
@@ -3007,7 +3057,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=OzbfCoIYG-I",
     "publishedAt": "2026-12-11T20:10:09+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-15T08:23:03.1372151+00:00"
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=p1LQunqUYnE",
@@ -3140,6 +3190,16 @@
     "fetchedAt": "2026-10-28T17:02:32.1498193+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=ucaMYZbgKTM",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "Keeping Up With Star Rail \u2014 Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
+    "sourceUrl": "https://www.youtube.com/watch?v=ucaMYZbgKTM",
+    "publishedAt": "2026-12-16T12:00:13+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=UgpJS9DKo84",
     "game": "STARRAIL",
     "type": "VIDEO",
@@ -3208,5 +3268,15 @@
     "publishedAt": "2026-08-25T20:00:32+08:00",
     "reviewStatus": "CONFIRMED",
     "fetchedAt": "2026-09-14T16:51:34.9504101+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=ZRelFP0xNwI",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "Character Preview | Ellen",
+    "sourceUrl": "https://www.youtube.com/watch?v=ZRelFP0xNwI",
+    "publishedAt": "2026-12-16T11:00:01+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-16T04:58:30.6348143+00:00"
   }
 ]
