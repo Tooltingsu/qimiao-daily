@@ -1,28 +1,22 @@
-今天是2026年12月15日，星期二
+今天是2026年12月16日，星期三
 
 游戏活动预览
--原神 周期玩法「深境螺旋」明日04:00刷新
--原神 发布视频【Anastasya's Character Trailer (Extract 1) | Genshin Impact #Anastasya #TeyvatVSPhanes】
--原神 发布视频【Anastasya's Character Trailer (Extract 2) | Genshin Impact #Anastasya #TeyvatVSPhanes】
--原神 发布视频【Anastasya's Character Trailer (Extract 3) | Genshin Impact #Anastasya #TeyvatVSPhanes】
--原神 发布视频【Anastasya's Character Trailer (Extract 4) | Genshin Impact #Anastasya #TeyvatVSPhanes】
--原神 发布视频【Anastasya's Character Trailer (Extract 5) | Genshin Impact #Anastasya #TeyvatVSPhanes】
--原神 发布视频【Anastasya's Character Trailer (Extract 6) | Genshin Impact #Anastasya #TeyvatVSPhanes】
--原神 发布视频【"I Have Taken My Place on the Board. We Suffer Not in Vain." #Anastasya #TeyvatVSPhanes】
--崩坏：星穹铁道 发布视频【"They'll find me, and this... behind me."】
--原神 发布视频【Character Trailer - "Danica: Whirling Anchorblade" | Genshin Impact  #Danica #TeyvatVSPhanes】
--原神 发布视频【Danica's Character Trailer (Extract 1) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
--原神 发布视频【Danica's Character Trailer (Extract 2) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
--原神 发布视频【Danica's Character Trailer (Extract 3) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
--原神 发布视频【Danica's Character Trailer (Extract 4) | Genshin Impact #Danica #TeyvatVSPhanes #TeamCryoArchon】
+-异环 活动「全站深境」剩余 0天15小时，将于明日04:00结束
+-原神 周期玩法「深境螺旋」今日04:00刷新
+-异环 发布视频【《异环》妮夏角色PV丨努力】
+-崩坏：星穹铁道 发布视频【Character Preview | Ellen】
+-原神 发布视频【With the Frostcrown's Arrival, the Long Night Draws to a Close. #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【New Archon Quests Act VII and Act VIII Now Available #TheWorldSheLoves #TeyvatVSPhanes】
+-崩坏：星穹铁道 发布视频【Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail】
+-原神 发布视频【Version 7.3 Now Available | Genshin Impact #Anastasya #TheWorldSheLoves #TeyvatVSPhanes】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
 
 BGI仓库更新
--全自动周一：新增领取励行修远奖励功能 (#3936) (65b0e04)
--update repo.json [skip ci] (8f59cf1)
+-地图追踪：删除「无智的凝冰体·贝洛沃迪港」路线末尾点位 (#3949) (097a1cb)
+-update repo.json [skip ci] (4926cdd)
 
 ——————————————————
 
