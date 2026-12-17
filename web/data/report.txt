@@ -1,15 +1,19 @@
-今天是2026年12月17日，星期四
+今天是2026年12月18日，星期五
+
+今天是【原神 那维莱特】的生日
+
+——————————————————
 
 游戏活动预览
--异环 活动「全站深境」将于今日04:00结束
--原神 发布视频【Her Chains, Her Love — Anecdotes of Anastasya #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Matrix of Eternally Transcendent Algorithms #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【"Darkness, perish!" #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
 
 BGI仓库更新
--update repo.json [skip ci] (759e253)
+-update repo.json [skip ci] (64a723b)
 
 ——————————————————
 
