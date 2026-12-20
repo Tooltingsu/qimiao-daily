@@ -1,24 +1,22 @@
-今天是2026年12月19日，星期六
+今天是2026年12月21日，星期一
 
-今天是【原神 莱依拉】的生日
+今天是【异环 伊洛伊】的生日
+今天是【原神 多莉】的生日
 
 ——————————————————
 
 游戏活动预览
--原神 发布视频【"Let the fire of heaven rain down, and scour the mortal realm." #TeyvatVSPhanes #TeamCryoArchon】
--原神 发布视频【Should you require anything, do not hesitate to let me know. #Danica #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 周期玩法「混沌回忆」今日04:00刷新
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
--自动剧情：对齐前台点击位置，点击角色横幅外的区域才能跳过 (#4082) (67bb155)
--支持新BOSS，解耦名单与路线 (#4078) (08cb580)
--fix(js): 修复 JS 异步任务在脚本停止后触发 V8 已释放异常的问题 (#4060) (f6af7d1)
 
 BGI仓库更新
--update repo.json [skip ci] (1bfa7cb)
--批量讨伐角色养成材料BOSS 0.8.5 (#3955) (74b4e42)
--战斗策略：万能策略新增“安娜斯塔夏”+“达妮卡” (#3956) (9bac1bc)
+-update repo.json [skip ci] (b38524d)
+-更新 (#3957) (b13de5c)
+-添加战斗策略：达妮卡奥黛塔阿罗夏桑多涅（JSON） (#3958) (de3b60d)
+-澄晶实 - 纳西妲_定向扫码采集版 (#3952) (4843d91)
 
 ——————————————————
 
