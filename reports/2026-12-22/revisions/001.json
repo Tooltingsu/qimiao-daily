@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "6d283fdba9b2ec11af1e1c6250d6d9769dd84eeb",
+  "reportHash": "sha256:653bcce577de50b4de7ec05ea85458cb53a7194807ede632fac6a0f7d5d915c6",
+  "generatedAt": "2026-12-21T20:07:07.9690827+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u670822\u65E5\uFF0C\u661F\u671F\u4E8C\n\n\u4ECA\u5929\u662F\u4E8C\u5341\u56DB\u8282\u6C14 \u51AC\u81F3\n\u4ECA\u5929\u662F\u3010\u539F\u795E \u5609\u660E\u3011\u7684\u751F\u65E5\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Natlan: Give it your all, \u0022Tumaini.\u0022 #GenshinImpact #Mavuika #TeyvatVSPhanes #TeamCryoArchon\u3011\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Inazuma: Let your heart guide the way. #GenshinImpact #RaidenShogun #TeyvatVSPhanes #TeamCryoArchon\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-chore: \u5347\u7EA7 BetterGI.Assets.Model \u81F3 1.0.42 (#4090) (d5d0b2b)\n-fix(teleport): \u7B49\u5F85\u5927\u5730\u56FE\u533A\u57DF\u62BD\u5C49\u7A33\u5B9A\u540E\u518D\u8BC6\u522B\u5730\u533A\uFF0C\u907F\u514D\u8BEF\u70B9\u5927\u5385 (f676641)\n-fix(teleport): \u5207\u6362\u5730\u533A\u524D\u5927\u5730\u56FE\u4E2D\u5FC3\u5B9A\u4F4D\u5931\u8D25\u65F6\u7F29\u653E\u91CD\u8BD5\u4E24\u6B21 (258d899)\n-fix(teleport): \u5927\u5730\u56FE\u5B9A\u4F4D\u4E0D\u53EF\u9760\u65F6\u8C03\u6574\u7F29\u653E\u5E76\u5728\u539F\u5730\u56FE\u91CD\u8BD5 (9b545f8)\n-fix(teleport): \u76EE\u6807\u4E0D\u53EF\u70B9\u51FB\u65F6\u4F18\u5148\u53C2\u8003\u552F\u4E00\u540C\u7C7B\u56FE\u6807\u5411\u753B\u9762\u4E2D\u5FC3\u8865\u62D6 (35297ad)\n-Update version to 0.68.1-alpha.1 (2f1c532)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-update repo.json [skip ci] (097c097)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "DEGRADED",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:ebc091ce043bc37030ba3c3b270645117222f7945d00b1ce849e13ff20ef27ca",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "6 commits in [2026-12-21T18:00:00.0000000\u002B08:00, 2026-12-22T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-21T20:06:52.0133985+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "1 commits in [2026-12-21T18:00:00.0000000\u002B08:00, 2026-12-22T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-21T20:06:52.0133985+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-21T20:06:52.0133985+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-21T20:06:52.0133985+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "DEGRADED",
+      "message": "Bilibili returned 412 after browser-header retries; official account feed needs an authorized session or fallback source.",
+      "checkedAt": "2026-12-21T20:06:52.0133985+00:00",
+      "usedCachedData": true
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 14 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-21T20:06:52.0133985+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
