@@ -1,26 +1,17 @@
-今天是2026年12月22日，星期二
-
-今天是二十四节气 冬至
-今天是【原神 嘉明】的生日
-
-——————————————————
+今天是2026年12月23日，星期三
 
 游戏活动预览
--原神 发布视频【Natlan: Give it your all, "Tumaini." #GenshinImpact #Mavuika #TeyvatVSPhanes #TeamCryoArchon】
--原神 发布视频【Inazuma: Let your heart guide the way. #GenshinImpact #RaidenShogun #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Fontaine: The show must go on, right? #GenshinImpact #Furina #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【"I do not forget." #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【Qingping: Decisive Match #GenshinImpact #Qingping】
+-原神 发布视频【Sumeru: I know you will find a way for life to endure. #Nahida #TeyvatVSPhanes #TeamCryoArchon】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
--chore: 升级 BetterGI.Assets.Model 至 1.0.42 (#4090) (d5d0b2b)
--fix(teleport): 等待大地图区域抽屉稳定后再识别地区，避免误点大厅 (f676641)
--fix(teleport): 切换地区前大地图中心定位失败时缩放重试两次 (258d899)
--fix(teleport): 大地图定位不可靠时调整缩放并在原地图重试 (9b545f8)
--fix(teleport): 目标不可点击时优先参考唯一同类图标向画面中心补拖 (35297ad)
--Update version to 0.68.1-alpha.1 (2f1c532)
 
 BGI仓库更新
--update repo.json [skip ci] (097c097)
+-update repo.json [skip ci] (11e0ef4)
 
 ——————————————————
 
