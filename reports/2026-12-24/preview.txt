@@ -1,0 +1,21 @@
+今天是2026年12月24日，星期四
+
+游戏活动预览
+-异环 周期玩法「轨外之境」明日04:00刷新
+-原神 发布视频【Snezhnaya: Dispel the curse. Restore this world to its true form. #Anastasya #TeyvatVSPhanes】
+-原神 发布视频【Mondstadt: Have faith. None of this will be in vain. #Venti #TeyvatVSPhanes #TeamCryoArchon】
+
+——————————————————
+
+BGI更新预告（所有改动随下一版本同步）
+-docs(zh-TW): localize Mainland IT terms (軟件/鼠標/算法) in README.zh-TW.md (#4103) (cccd4ae)
+
+BGI仓库更新
+-js: 七圣召唤七日历练 & CD-Aware-AutoGather 细微改进 (#3960) (8da9c08)
+-自动购买商品 3.7.4 (#3962) (15fbfb0)
+-update repo.json [skip ci] (94ddb10)
+
+——————————————————
+
+美图分享
+今汐 鸣潮 来源：pixiv
