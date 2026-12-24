@@ -1,19 +1,24 @@
-今天是2026年12月24日，星期四
+今天是2026年12月25日，星期五
+
+今天是【崩坏3 普罗米修斯】的生日
+
+——————————————————
 
 游戏活动预览
--异环 周期玩法「轨外之境」明日04:00刷新
--原神 发布视频【Snezhnaya: Dispel the curse. Restore this world to its true form. #Anastasya #TeyvatVSPhanes】
--原神 发布视频【Mondstadt: Have faith. None of this will be in vain. #Venti #TeyvatVSPhanes #TeamCryoArchon】
+-异环 周期玩法「轨外之境」今日04:00刷新
+-原神 发布视频【Liyue: You shall yet voyage across the heavens and traverse the sea of stars. #Zhongli】
+-原神 发布视频【Beneath the moon, graceful figures dance as the soft strains of song linger in the falling snow.】
+-原神 发布视频【Nod-Krai: Come. Let us bring truth back to this world. #Columbina #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 发布视频【Astral Glamor | Ellen】
+-崩坏：星穹铁道 发布视频【Stellar Photography | "Please accept my invitation to take the stage."】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
--docs(zh-TW): localize Mainland IT terms (軟件/鼠標/算法) in README.zh-TW.md (#4103) (cccd4ae)
 
 BGI仓库更新
--js: 七圣召唤七日历练 & CD-Aware-AutoGather 细微改进 (#3960) (8da9c08)
--自动购买商品 3.7.4 (#3962) (15fbfb0)
--update repo.json [skip ci] (94ddb10)
+-feat: 补充达妮卡 (#3969) (c723526)
+-update repo.json [skip ci] (e1417c0)
 
 ——————————————————
 
