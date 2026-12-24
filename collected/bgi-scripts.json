@@ -1,26 +1,18 @@
 [
   {
     "repository": "babalae/bettergi-scripts-list",
-    "sha": "8da9c08aaeea9ccc57ba0809c08984acbfdfdcfe",
-    "subject": "js: \u4E03\u5723\u53EC\u5524\u4E03\u65E5\u5386\u7EC3 \u0026 CD-Aware-AutoGather \u7EC6\u5FAE\u6539\u8FDB (#3960)",
-    "url": "https://github.com/babalae/bettergi-scripts-list/commit/8da9c08aaeea9ccc57ba0809c08984acbfdfdcfe",
-    "committedAt": "2026-12-23T11:13:56+00:00",
-    "fetchedAt": "2026-12-23T17:47:09.5187078+00:00"
+    "sha": "c723526bb8ad08fe072ff81d4ef1c7e4949be8a7",
+    "subject": "feat: \u8865\u5145\u8FBE\u59AE\u5361 (#3969)",
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/c723526bb8ad08fe072ff81d4ef1c7e4949be8a7",
+    "committedAt": "2026-12-24T11:14:53+00:00",
+    "fetchedAt": "2026-12-24T17:36:05.233407+00:00"
   },
   {
     "repository": "babalae/bettergi-scripts-list",
-    "sha": "15fbfb08004cff98ac44989184c455e0564b5b9e",
-    "subject": "\u81EA\u52A8\u8D2D\u4E70\u5546\u54C1 3.7.4 (#3962)",
-    "url": "https://github.com/babalae/bettergi-scripts-list/commit/15fbfb08004cff98ac44989184c455e0564b5b9e",
-    "committedAt": "2026-12-23T11:14:37+00:00",
-    "fetchedAt": "2026-12-23T17:47:09.5187078+00:00"
-  },
-  {
-    "repository": "babalae/bettergi-scripts-list",
-    "sha": "94ddb105641f1b42880a3c6857371187e2df252d",
+    "sha": "e1417c0f0e6fab554afb3a74b0856f762bd4cf8a",
     "subject": "update repo.json [skip ci]",
-    "url": "https://github.com/babalae/bettergi-scripts-list/commit/94ddb105641f1b42880a3c6857371187e2df252d",
-    "committedAt": "2026-12-23T17:07:51+00:00",
-    "fetchedAt": "2026-12-23T17:47:09.5187078+00:00"
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/e1417c0f0e6fab554afb3a74b0856f762bd4cf8a",
+    "committedAt": "2026-12-24T17:08:07+00:00",
+    "fetchedAt": "2026-12-24T17:36:05.233407+00:00"
   }
 ]
