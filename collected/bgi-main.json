@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "repository": "babalae/better-genshin-impact",
+    "sha": "f9d3086423573566a43058bb964b8c796799b9bd",
+    "subject": "Update version to 0.69.0",
+    "url": "https://github.com/babalae/better-genshin-impact/commit/f9d3086423573566a43058bb964b8c796799b9bd",
+    "committedAt": "2026-12-25T12:50:11+00:00",
+    "fetchedAt": "2026-12-25T17:31:29.864477+00:00"
+  }
+]
