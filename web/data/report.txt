@@ -1,24 +1,19 @@
-今天是2026年12月25日，星期五
-
-今天是【崩坏3 普罗米修斯】的生日
-
-——————————————————
+今天是2026年12月26日，星期六
 
 游戏活动预览
--异环 周期玩法「轨外之境」今日04:00刷新
--原神 发布视频【Liyue: You shall yet voyage across the heavens and traverse the sea of stars. #Zhongli】
--原神 发布视频【Beneath the moon, graceful figures dance as the soft strains of song linger in the falling snow.】
--原神 发布视频【Nod-Krai: Come. Let us bring truth back to this world. #Columbina #TeyvatVSPhanes #TeamCryoArchon】
--崩坏：星穹铁道 发布视频【Astral Glamor | Ellen】
--崩坏：星穹铁道 发布视频【Stellar Photography | "Please accept my invitation to take the stage."】
+-崩坏：星穹铁道 发布视频【Astral Glamor | Astra Yao】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
+-Update version to 0.69.0 (f9d3086)
 
 BGI仓库更新
--feat: 补充达妮卡 (#3969) (c723526)
--update repo.json [skip ci] (e1417c0)
+-fix (#3971) (9045d70)
+-自动购买商品 3.7.5 (#3972) (644e585)
+-AutoYuanQin: 新增八首曲谱并修复面板闪退、乐器选择不生效 (#3964) (3cab81c)
+-博士周本充能：充能流程加快 (#3961) (2f8ccc9)
+-update repo.json [skip ci] (3a01343)
 
 ——————————————————
 

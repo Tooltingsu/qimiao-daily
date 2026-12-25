@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-26",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "bada5173b475e1bf173921f9554f4b32755397ca",
+  "reportHash": "sha256:325bbcdbde74a35bd6cb927690ed01dc431882c44b882fa2266be2cc856837dd",
+  "generatedAt": "2026-12-25T17:31:45.7954088+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2026\u5E7412\u670826\u65E5\uFF0C\u661F\u671F\u516D\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u5D29\u574F\uFF1A\u661F\u7A79\u94C1\u9053 \u53D1\u5E03\u89C6\u9891\u3010Astral Glamor | Astra Yao\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-Update version to 0.69.0 (f9d3086)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-fix (#3971) (9045d70)\n-\u81EA\u52A8\u8D2D\u4E70\u5546\u54C1 3.7.5 (#3972) (644e585)\n-AutoYuanQin: \u65B0\u589E\u516B\u9996\u66F2\u8C31\u5E76\u4FEE\u590D\u9762\u677F\u95EA\u9000\u3001\u4E50\u5668\u9009\u62E9\u4E0D\u751F\u6548 (#3964) (3cab81c)\n-\u535A\u58EB\u5468\u672C\u5145\u80FD\uFF1A\u5145\u80FD\u6D41\u7A0B\u52A0\u5FEB (#3961) (2f8ccc9)\n-update repo.json [skip ci] (3a01343)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "DEGRADED",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:d8cdf0a63f5efaf6a0ef45b8fb9216d44e05d3241074aeaf2cb0ee2cd1e5b069",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "1 commits in [2026-12-25T18:00:00.0000000\u002B08:00, 2026-12-26T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-25T17:31:29.864477+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "5 commits in [2026-12-25T18:00:00.0000000\u002B08:00, 2026-12-26T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2026-12-25T17:31:29.864477+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-25T17:31:29.864477+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2026-12-25T17:31:29.864477+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "DEGRADED",
+      "message": "Bilibili returned 412 after browser-header retries; official account feed needs an authorized session or fallback source.",
+      "checkedAt": "2026-12-25T17:31:29.864477+00:00",
+      "usedCachedData": true
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 20 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2026-12-25T17:31:29.864477+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
