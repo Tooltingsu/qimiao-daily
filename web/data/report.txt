@@ -1,16 +1,16 @@
-今天是2026年12月27日，星期日
+今天是2026年12月28日，星期一
 
 游戏活动预览
--原神 发布视频【Purpose of a Journey #GenshinImpact #Aether #Lumine #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 发布视频【🌟 Let's Have A Vacation Here! Firefly's Dream Getaway Is...】
+-原神 发布视频【Your next adventure... is Paimon invited too...? #Paimon #TeyvatVSPhanes #TeamCryoArchon】
+-原神 发布视频【I just assumed you'll be with me on every journey from now on. #TeyvatVSPhanes #TeamCryoArchon】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
 
 BGI仓库更新
--Revert "魔晶块微调 (#3974)" (28780af)
--update repo.json [skip ci] (aaf0062)
--update repo.json [skip ci] (0995ae9)
+-update repo.json [skip ci] (bf008b0)
 
 ——————————————————
 
