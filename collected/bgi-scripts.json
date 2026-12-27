@@ -1,26 +1,10 @@
 [
   {
     "repository": "babalae/bettergi-scripts-list",
-    "sha": "28780afb3e509474f3c3cb1db5eafb2caf098af5",
-    "subject": "Revert \u0022\u9B54\u6676\u5757\u5FAE\u8C03 (#3974)\u0022",
-    "url": "https://github.com/babalae/bettergi-scripts-list/commit/28780afb3e509474f3c3cb1db5eafb2caf098af5",
-    "committedAt": "2026-12-26T13:34:11+00:00",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
-  },
-  {
-    "repository": "babalae/bettergi-scripts-list",
-    "sha": "aaf0062f5da1ff5771a07a2a23d7d5bcc4563e26",
+    "sha": "bf008b0217969dd84e62aab259a2ac0e2836f67a",
     "subject": "update repo.json [skip ci]",
-    "url": "https://github.com/babalae/bettergi-scripts-list/commit/aaf0062f5da1ff5771a07a2a23d7d5bcc4563e26",
-    "committedAt": "2026-12-26T13:36:21+00:00",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
-  },
-  {
-    "repository": "babalae/bettergi-scripts-list",
-    "sha": "0995ae9d2cd34dd390e4316781a73ba9eb17469c",
-    "subject": "update repo.json [skip ci]",
-    "url": "https://github.com/babalae/bettergi-scripts-list/commit/0995ae9d2cd34dd390e4316781a73ba9eb17469c",
-    "committedAt": "2026-12-26T16:07:49+00:00",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/bf008b0217969dd84e62aab259a2ac0e2836f67a",
+    "committedAt": "2026-12-27T16:52:30+00:00",
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   }
 ]

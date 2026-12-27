@@ -47,7 +47,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=_EdwYt-B1j4",
     "publishedAt": "2026-12-23T20:00:34+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=-0-j8PKFPgA",
@@ -57,7 +57,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=-0-j8PKFPgA",
     "publishedAt": "2026-12-26T18:00:15+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=-FWcVlLsjBA",
@@ -87,7 +87,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=0jk0woLlQ8U",
     "publishedAt": "2026-12-23T18:00:12+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=0lcI9ZXq6ps",
@@ -127,7 +127,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=16T4VpbJezM",
     "publishedAt": "2026-12-24T20:00:33+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=1SIfQdwas54",
@@ -477,7 +477,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=am96mQmivG0",
     "publishedAt": "2026-12-22T12:03:27+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=AmnM4nuNj0M",
@@ -527,7 +527,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=B4xszI39UjM",
     "publishedAt": "2026-12-22T18:00:09+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=Bi2Ldfr9In8",
@@ -577,7 +577,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=c9sQ6GLQD1o",
     "publishedAt": "2026-12-24T18:05:35+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=c9zVy-KK4o0",
@@ -757,7 +757,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=DuyLzjivnrU",
     "publishedAt": "2026-12-24T18:00:35+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=DW5BqGKFU28",
@@ -877,7 +877,17 @@
     "sourceUrl": "https://www.youtube.com/watch?v=fAMG2Iu7c-s",
     "publishedAt": "2026-12-22T18:00:37+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=ffR0YHEapQM",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "Your next adventure... is Paimon invited too...? #Paimon #TeyvatVSPhanes #TeamCryoArchon",
+    "sourceUrl": "https://www.youtube.com/watch?v=ffR0YHEapQM",
+    "publishedAt": "2026-12-27T18:00:37+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=fj_3aa897zo",
@@ -1037,7 +1047,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=igTN0lpn-4k",
     "publishedAt": "2026-12-22T20:00:34+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=iLq-k3dM2qg",
@@ -1257,7 +1267,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=MuaDEloWTuY",
     "publishedAt": "2026-12-21T20:00:04+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=muL-0ibmab4",
@@ -1400,6 +1410,16 @@
     "fetchedAt": "2026-11-02T20:39:40.3447557+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=p0_rcVli6J8",
+    "game": "GENSHIN",
+    "type": "VIDEO",
+    "title": "I just assumed you\u0027ll be with me on every journey from now on. #TeyvatVSPhanes #TeamCryoArchon",
+    "sourceUrl": "https://www.youtube.com/watch?v=p0_rcVli6J8",
+    "publishedAt": "2026-12-27T18:05:35+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=P2qFGpIZqq4",
     "game": "GENSHIN",
     "type": "VIDEO",
@@ -1487,7 +1507,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=QzXNnarIrxU",
     "publishedAt": "2026-12-26T12:00:13+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=r6Ez40caiEE",
@@ -1747,7 +1767,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=VkfXMnOIN2w",
     "publishedAt": "2026-12-22T18:03:33+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=vP5c9J4QQCo",
@@ -2617,7 +2637,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=_rXbQ-i3bOo",
     "publishedAt": "2026-12-25T20:00:02+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=-Tb0gXqTFdM",
@@ -2657,7 +2677,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=2LGOyl7SUug",
     "publishedAt": "2026-12-24T20:00:34+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=3Id6j-gmaww",
@@ -2987,7 +3007,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=FyA2BGFkKiI",
     "publishedAt": "2026-12-12T14:00:15+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=FZhukNdLXkQ",
@@ -3007,7 +3027,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=ggYdKKfA_WY",
     "publishedAt": "2026-12-11T21:35:15+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=GpykEcVpzGs",
@@ -3037,7 +3057,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=GVHpwqFiVlc",
     "publishedAt": "2026-12-12T12:00:22+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=gXAqh3C8EXs",
@@ -3067,7 +3087,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=HqH2rtxa1zo",
     "publishedAt": "2026-12-20T12:00:18+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "cdca9c2b-2df7-4351-a1ca-089608a63296",
@@ -3127,7 +3147,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=iKgwO1GHqdc",
     "publishedAt": "2026-12-12T13:00:29+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ItNs39qvw_w",
@@ -3177,7 +3197,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=lmKk7pnfvbI",
     "publishedAt": "2026-12-17T11:00:29+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=lvdpafREDLk",
@@ -3267,7 +3287,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=o0WDpIO7ZkI",
     "publishedAt": "2026-12-15T12:00:03+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=oMw1Wtcn20Q",
@@ -3350,6 +3370,16 @@
     "fetchedAt": "2026-11-09T21:20:44.7454785+00:00"
   },
   {
+    "id": "https://www.youtube.com/watch?v=QerDIgIz9pc",
+    "game": "STARRAIL",
+    "type": "VIDEO",
+    "title": "\uD83C\uDF1F Let\u0027s Have A Vacation Here! Firefly\u0027s Dream Getaway Is...",
+    "sourceUrl": "https://www.youtube.com/watch?v=QerDIgIz9pc",
+    "publishedAt": "2026-12-27T18:00:20+08:00",
+    "reviewStatus": "CONFIRMED",
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
+  },
+  {
     "id": "https://www.youtube.com/watch?v=r2ZUaFTmQ9g",
     "game": "STARRAIL",
     "type": "VIDEO",
@@ -3427,7 +3457,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=TdbdRgS_Ics",
     "publishedAt": "2026-12-25T00:00:31+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=twrZobrx0ZM",
@@ -3447,7 +3477,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=uC5rxoX-PH8",
     "publishedAt": "2026-12-17T12:00:33+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=ucaMYZbgKTM",
@@ -3457,7 +3487,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=ucaMYZbgKTM",
     "publishedAt": "2026-12-16T12:00:13+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=UgpJS9DKo84",
@@ -3517,7 +3547,7 @@
     "sourceUrl": "https://www.youtube.com/watch?v=Z1QFQemNnu4",
     "publishedAt": "2026-12-23T11:00:33+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   },
   {
     "id": "https://www.youtube.com/watch?v=zgad2zJnk-0",
@@ -3547,6 +3577,6 @@
     "sourceUrl": "https://www.youtube.com/watch?v=ZRelFP0xNwI",
     "publishedAt": "2026-12-16T11:00:01+08:00",
     "reviewStatus": "CONFIRMED",
-    "fetchedAt": "2026-12-26T16:48:01.3323451+00:00"
+    "fetchedAt": "2026-12-27T17:17:48.1922837+00:00"
   }
 ]
