@@ -1,16 +1,18 @@
-今天是2026年12月28日，星期一
+今天是2026年12月29日，星期二
+
+今天是【原神 提纳里】的生日
+
+——————————————————
 
 游戏活动预览
--崩坏：星穹铁道 发布视频【🌟 Let's Have A Vacation Here! Firefly's Dream Getaway Is...】
--原神 发布视频【Your next adventure... is Paimon invited too...? #Paimon #TeyvatVSPhanes #TeamCryoArchon】
--原神 发布视频【I just assumed you'll be with me on every journey from now on. #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 发布视频【🌟 Relaaax~ Try Out Kafka's Relaxation Technique】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
 
 BGI仓库更新
--update repo.json [skip ci] (bf008b0)
+-update repo.json [skip ci] (9bf661f)
 
 ——————————————————
 
