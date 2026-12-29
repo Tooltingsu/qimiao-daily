@@ -1,0 +1,17 @@
+今天是2026年12月30日，星期三
+
+游戏活动预览
+-原神 发布视频【Cutscene Animation: "The False Horned Steed" | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 发布视频【🌟 Mind-Blowing Delicacies! Aventurine's Must-Eat List of the Year?】
+
+——————————————————
+
+BGI更新预告（所有改动随下一版本同步）
+
+BGI仓库更新
+-update repo.json [skip ci] (05bd5dd)
+
+——————————————————
+
+美图分享
+今汐 鸣潮 来源：pixiv

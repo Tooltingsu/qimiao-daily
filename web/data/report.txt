@@ -1,18 +1,15 @@
-今天是2026年12月29日，星期二
-
-今天是【原神 提纳里】的生日
-
-——————————————————
+今天是2026年12月30日，星期三
 
 游戏活动预览
--崩坏：星穹铁道 发布视频【🌟 Relaaax~ Try Out Kafka's Relaxation Technique】
+-原神 发布视频【Cutscene Animation: "The False Horned Steed" | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 发布视频【🌟 Mind-Blowing Delicacies! Aventurine's Must-Eat List of the Year?】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
 
 BGI仓库更新
--update repo.json [skip ci] (9bf661f)
+-update repo.json [skip ci] (05bd5dd)
 
 ——————————————————
 
