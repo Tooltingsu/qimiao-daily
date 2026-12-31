@@ -1,20 +1,24 @@
-今天是2026年12月31日，星期四
+今天是2027年1月1日，星期五
 
-今天是【原神 钟离】的生日
+今天是节日 元旦
+今天是【异环 卡厄斯】的生日
+今天是【崩坏3 比安卡・幽兰黛尔・阿塔吉娜】的生日
 
 ——————————————————
 
 游戏活动预览
--原神 周期玩法「幻想真境剧诗」明日04:00刷新
--崩坏：星穹铁道 发布视频【🌟A Holiday Party on the Express? Himeko Has an Idea】
--原神 发布视频【Cutscene Animation: "To a Dawn Unstained" | Genshin Impact #Anastasya #TeyvatVSPhanes】
+-原神 周期玩法「幻想真境剧诗」今日04:00刷新
+-原神 发布视频【Story Teaser: ...Be Remembered | Genshin Impact #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 发布视频【🌟 Aeon, Aeon! Please Hear My Wish~】
+-原神 发布视频【Story Teaser: What Cannot Be Remembered | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon】
+-崩坏：星穹铁道 发布视频【Stellar Photography | Astral Express Livestream Returns】
 
 ——————————————————
 
 BGI更新预告（所有改动随下一版本同步）
 
 BGI仓库更新
--update repo.json [skip ci] (651c714)
+-update repo.json [skip ci] (8643deb)
 
 ——————————————————
 
