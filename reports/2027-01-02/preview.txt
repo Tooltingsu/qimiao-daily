@@ -1,0 +1,21 @@
+今天是2027年1月2日，星期六
+
+游戏活动预览
+-原神 发布视频【Cutscene Animation: "Born of Love" | Genshin Impact #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon】
+
+——————————————————
+
+BGI更新预告（所有改动随下一版本同步）
+-feat(music): 曲库支持星标收藏置顶、仅收藏筛选与多维度排序 (#4129) (e0285a4)
+
+BGI仓库更新
+-feat(BackpackScanner): v1.2.1 新增7.3模板、星蕈MAE区分、扫描结束ESC及中文名称 (#3998) (bac2bc5)
+-删除了旧的仓库，重新上传 (#3984) (0c7ca4a)
+-feat(combat): add 安瓦米奥达-6皇分化Q (#3997) (e080ae9)
+-v2.78背包材料统计加速扫描 (#3982) (8bb6bc4)
+-update repo.json [skip ci] (fe80065)
+
+——————————————————
+
+美图分享
+今汐 鸣潮 来源：pixiv

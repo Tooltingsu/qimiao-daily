@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-02",
+  "revision": 1,
+  "state": "READY",
+  "sourceCommit": "27e2bc0ee19f7d5d6eea27ab9968bc8eafb76783",
+  "reportHash": "sha256:e3b6d55c05442ebc72b98f555ea7e95492e1abad5f6acda02d6850c47aaf906e",
+  "generatedAt": "2027-01-01T18:46:46.6250006+00:00",
+  "lockedAt": null,
+  "lockReason": null,
+  "publishedAt": null,
+  "content": "\u4ECA\u5929\u662F2027\u5E741\u67082\u65E5\uFF0C\u661F\u671F\u516D\n\n\u6E38\u620F\u6D3B\u52A8\u9884\u89C8\n-\u539F\u795E \u53D1\u5E03\u89C6\u9891\u3010Cutscene Animation: \u0022Born of Love\u0022 | Genshin Impact #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon\u3011\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\nBGI\u66F4\u65B0\u9884\u544A\uFF08\u6240\u6709\u6539\u52A8\u968F\u4E0B\u4E00\u7248\u672C\u540C\u6B65\uFF09\n-feat(music): \u66F2\u5E93\u652F\u6301\u661F\u6807\u6536\u85CF\u7F6E\u9876\u3001\u4EC5\u6536\u85CF\u7B5B\u9009\u4E0E\u591A\u7EF4\u5EA6\u6392\u5E8F (#4129) (e0285a4)\n\nBGI\u4ED3\u5E93\u66F4\u65B0\n-feat(BackpackScanner): v1.2.1 \u65B0\u589E7.3\u6A21\u677F\u3001\u661F\u8548MAE\u533A\u5206\u3001\u626B\u63CF\u7ED3\u675FESC\u53CA\u4E2D\u6587\u540D\u79F0 (#3998) (bac2bc5)\n-\u5220\u9664\u4E86\u65E7\u7684\u4ED3\u5E93\uFF0C\u91CD\u65B0\u4E0A\u4F20 (#3984) (0c7ca4a)\n-feat(combat): add \u5B89\u74E6\u7C73\u5965\u8FBE-6\u7687\u5206\u5316Q (#3997) (e080ae9)\n-v2.78\u80CC\u5305\u6750\u6599\u7EDF\u8BA1\u52A0\u901F\u626B\u63CF (#3982) (8bb6bc4)\n-update repo.json [skip ci] (fe80065)\n\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n\n\u7F8E\u56FE\u5206\u4EAB\n\u4ECA\u6C50 \u9E23\u6F6E \u6765\u6E90\uFF1Apixiv",
+  "health": "DEGRADED",
+  "validationState": "VALID",
+  "selectedArtwork": [
+    {
+      "platform": "PIXIV",
+      "artworkId": "149246332",
+      "character": "\u4ECA\u6C50",
+      "franchise": "\u9E23\u6F6E",
+      "title": "\u4ECA\u6C50",
+      "author": "\u662F\u54B8\u9C7C\u554A",
+      "sourceUrl": "https://www.pixiv.net/artworks/149246332",
+      "thumbnailUrl": "https://i.pximg.net/c/250x250_80_a2/img-master/img/2026/09/04/02/43/49/149246332_p0_square1200.jpg",
+      "reviewStatus": "CONFIRMED",
+      "selectedForReport": true,
+      "publishedAt": "2026-09-04T02:43:49+09:00",
+      "fetchedAt": "2026-09-10T15:20:28.9363239+00:00"
+    }
+  ],
+  "payloadHash": "sha256:fa6a94eb7667bbf0693e69e25575f0f3f58b0b074b44541c16209ec05de5dcec",
+  "providerStatuses": [
+    {
+      "provider": "GitHub:babalae/better-genshin-impact",
+      "status": "HEALTHY",
+      "message": "1 commits in [2027-01-01T18:00:00.0000000\u002B08:00, 2027-01-02T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2027-01-01T18:46:32.4643393+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "GitHub:babalae/bettergi-scripts-list",
+      "status": "HEALTHY",
+      "message": "5 commits in [2027-01-01T18:00:00.0000000\u002B08:00, 2027-01-02T18:00:00.0000000\u002B08:00); provisional before cutoff",
+      "checkedAt": "2027-01-01T18:46:32.4643393+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:GENSHIN",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2027-01-01T18:46:32.4643393+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:STARRAIL",
+      "status": "HEALTHY",
+      "message": "Fetched 15 official candidates.",
+      "checkedAt": "2027-01-01T18:46:32.4643393+00:00",
+      "usedCachedData": false
+    },
+    {
+      "provider": "Video:NTE",
+      "status": "DEGRADED",
+      "message": "Bilibili returned 412 after browser-header retries; official account feed needs an authorized session or fallback source.",
+      "checkedAt": "2027-01-01T18:46:32.4643393+00:00",
+      "usedCachedData": true
+    },
+    {
+      "provider": "Pixiv",
+      "status": "HEALTHY",
+      "message": "Added 8 candidates and refreshed 0 thumbnail metadata; no original images downloaded.",
+      "checkedAt": "2027-01-01T18:46:32.4643393+00:00",
+      "usedCachedData": false
+    }
+  ]
+}
