@@ -1,10 +1,42 @@
 [
   {
     "repository": "babalae/bettergi-scripts-list",
-    "sha": "8643deb49af5130bcb3dc38d7a1073cb6d08f11e",
+    "sha": "bac2bc5246b04c9c4a24b88dc62520e5f2b77c87",
+    "subject": "feat(BackpackScanner): v1.2.1 \u65B0\u589E7.3\u6A21\u677F\u3001\u661F\u8548MAE\u533A\u5206\u3001\u626B\u63CF\u7ED3\u675FESC\u53CA\u4E2D\u6587\u540D\u79F0 (#3998)",
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/bac2bc5246b04c9c4a24b88dc62520e5f2b77c87",
+    "committedAt": "2027-01-01T11:09:27+00:00",
+    "fetchedAt": "2027-01-01T18:46:32.4643393+00:00"
+  },
+  {
+    "repository": "babalae/bettergi-scripts-list",
+    "sha": "0c7ca4a90404ad6d89fa0ba8b6734ff2793749f9",
+    "subject": "\u5220\u9664\u4E86\u65E7\u7684\u4ED3\u5E93\uFF0C\u91CD\u65B0\u4E0A\u4F20 (#3984)",
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/0c7ca4a90404ad6d89fa0ba8b6734ff2793749f9",
+    "committedAt": "2027-01-01T14:44:04+00:00",
+    "fetchedAt": "2027-01-01T18:46:32.4643393+00:00"
+  },
+  {
+    "repository": "babalae/bettergi-scripts-list",
+    "sha": "e080ae98c19576b0a474652a34b0c28b74c428a4",
+    "subject": "feat(combat): add \u5B89\u74E6\u7C73\u5965\u8FBE-6\u7687\u5206\u5316Q (#3997)",
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/e080ae98c19576b0a474652a34b0c28b74c428a4",
+    "committedAt": "2027-01-01T16:21:13+00:00",
+    "fetchedAt": "2027-01-01T18:46:32.4643393+00:00"
+  },
+  {
+    "repository": "babalae/bettergi-scripts-list",
+    "sha": "8bb6bc40a3e463bfebf039cbdf7321379cd8a0ad",
+    "subject": "v2.78\u80CC\u5305\u6750\u6599\u7EDF\u8BA1\u52A0\u901F\u626B\u63CF (#3982)",
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/8bb6bc40a3e463bfebf039cbdf7321379cd8a0ad",
+    "committedAt": "2027-01-01T16:33:34+00:00",
+    "fetchedAt": "2027-01-01T18:46:32.4643393+00:00"
+  },
+  {
+    "repository": "babalae/bettergi-scripts-list",
+    "sha": "fe8006538b18582720d0933fc1d9ecfe5bc4f86f",
     "subject": "update repo.json [skip ci]",
-    "url": "https://github.com/babalae/bettergi-scripts-list/commit/8643deb49af5130bcb3dc38d7a1073cb6d08f11e",
-    "committedAt": "2026-12-31T17:47:09+00:00",
-    "fetchedAt": "2026-12-31T18:30:36.3380086+00:00"
+    "url": "https://github.com/babalae/bettergi-scripts-list/commit/fe8006538b18582720d0933fc1d9ecfe5bc4f86f",
+    "committedAt": "2027-01-01T18:01:00+00:00",
+    "fetchedAt": "2027-01-01T18:46:32.4643393+00:00"
   }
 ]
